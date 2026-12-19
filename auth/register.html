@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinePop - Register</title>
+  <link rel="stylesheet" href="../styles/base.css">
+<link rel="stylesheet" href="../styles/auth.css">
+
+</head>
+<body class="login-body">
+  <header class="navbar">
+    <a class="brand" href="../index.html">
+      <img class="icon-img" src="../assets/icons/logo-header.svg" alt="CinePop logo">
+      <span>CinePop</span>
+    </a>
+
+    <nav class="nav-menu">
+      <a class="btn-pill" href="../index.html">← Back to home</a>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <section class="login-shell">
+      <div class="login-left">
+        <div class="login-badge icon-row">
+          <img class="icon-img" src="../assets/icons/icon-user-plus.svg" alt="">
+          <span>Join CinePop</span>
+        </div>
+
+        <h1 class="login-title">Join the front row.</h1>
+        <p class="login-desc">Create a free account and turn every movie night into a two-click ritual.</p>
+
+        <div class="ticket-stub">
+          <div class="ticket-main">
+            <small class="eyebrow">CinePop Membership</small>
+            <strong>Admit one</strong>
+            <span class="muted">Your first show starts here</span>
+          </div>
+          <div class="ticket-side">
+            <img class="icon-img" src="../assets/icons/icon-user-plus.svg" alt="">
+            <small>SEAT</small>
+            <strong>B2</strong>
+          </div>
+        </div>
+
+        <div class="login-benefits">
+          <div class="benefit-item">
+            <div class="benefit-box">
+              <img class="icon-img" src="../assets/icons/icon-pick-seats.svg" alt="">
+            </div>
+            <span>Pick seats from a live seat map</span>
+          </div>
+
+          <div class="benefit-item">
+            <div class="benefit-box">
+              <img class="icon-img" src="../assets/icons/icon-tag.svg" alt="">
+            </div>
+            <span>Apply promo codes at checkout</span>
+          </div>
+
+          <div class="benefit-item">
+            <div class="benefit-box">
+              <img class="icon-img" src="../assets/icons/icon-ticket.svg" alt="">
+            </div>
+            <span>Keep digital tickets handy</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="login-right" action="login.html">
+        <span class="eyebrow">New membership</span>
+        <h2>Create your account</h2>
+        <p class="login-sub">It takes less than a minute. No credit card needed.</p>
+
+        <label class="login-field">
+          <span>Full name</span>
+          <input class="login-input" type="text" name="name" placeholder="e.g. Maya Putri" required>
+        </label>
+
+        <label class="login-field">
+          <span>Email address</span>
+          <input class="login-input" type="email" name="email" placeholder="you@example.com" required>
+        </label>
+
+        <label class="login-field">
+          <span>Password</span>
+          <div class="login-pass-wrap">
+            <input type="password" name="password" minlength="6" placeholder="At least 6 characters" required>
+            <img class="icon-img" src="../assets/icons/icon-eye.svg" alt="Show password">
+          </div>
+          <small class="field-hint">Use at least 6 characters.</small>
+        </label>
+
+        <label class="login-field">
+          <span>Confirm password</span>
+          <input class="login-input" type="password" name="confirm_password" minlength="6" placeholder="Repeat your password" required>
+        </label>
+
+        <button class="btn-mocha" type="submit">Create account</button>
+        <p class="login-switch">Already have an account? <a href="login.html">Log in instead</a></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-top">
+      <div>
+        <div class="icon-row">
+          <img class="icon-img" src="../assets/icons/logo-footer.svg" alt="CinePop footer logo">
+          <strong>CinePop</strong>
+        </div>
+        <p>Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+
+      <div class="footer-cols">
+        <div>
+          <p><strong>Explore</strong></p>
+          <p>Now Showing</p>
+          <p>Browse all movies</p>
+          <p>Log in</p>
+          <p>Sign up</p>
+        </div>
+        <div>
+          <p><strong>Box Office</strong></p>
+          <p>Admin panel</p>
+          <p>Schedules</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 CinePop.</p>
+    </div>
+  </footer>
+</body>
+</html>

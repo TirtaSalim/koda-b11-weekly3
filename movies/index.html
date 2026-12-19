@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinePop - All Movies</title>
+  <link rel="stylesheet" href="../styles/base.css">
+<link rel="stylesheet" href="../styles/pages.css">
+
+</head>
+<body class="home-body login-body">
+  <header class="navbar">
+    <a class="brand" href="../index.html">
+      <img class="icon-img" src="../assets/icons/logo-header.svg" alt="CinePop logo">
+      <span>CinePop</span>
+    </a>
+
+    <nav class="nav-menu">
+      <a href="../index.html">Now Showing</a>
+      <a href="index.html">All Movies</a>
+      <a href="../auth/login.html">Log in</a>
+      <a class="btn-mocha" href="../auth/register.html">Sign up</a>
+    </nav>
+  </header>
+
+  <main class="home-main">
+    <section class="section-head">
+      <div>
+        <span class="login-badge">Now on the marquee</span>
+        <h1>Browse all movies</h1>
+        <p class="login-desc">Search every title in the catalog, combine filters, and sort the results. Pick a movie to see its showtimes.</p>
+      </div>
+      <a class="btn-pill icon-row" href="index.html">
+  <img class="icon-img" src="../assets/icons/icon-clear.svg" alt="">
+  <span>Clear filters</span>
+</a>
+>
+      </a>
+    </section>
+
+    <section class="catalog-layout">
+      <aside class="filter-panel">
+        <div class="filter-panel-head">
+          <div class="icon-row">
+            <img class="icon-img" src="../assets/icons/icon-filters.svg" alt="">
+            <strong>Filters</strong>
+          </div>
+          <small class="field-hint">50 titles</small>
+        </div>
+
+        <label class="login-field">
+          <span>Search movies</span>
+          <input class="login-input" type="search" name="q" placeholder="Title, genre, or rating">
+        </label>
+
+        <label class="login-field">
+          <span>Age rating</span>
+          <select class="filter-select" name="rating">
+            <option>All ratings</option>
+            <option>PG-13</option>
+            <option>R</option>
+            <option>PG</option>
+          </select>
+        </label>
+
+        <label class="login-field">
+          <span>Runtime</span>
+          <select class="filter-select" name="runtime">
+            <option>Any runtime</option>
+            <option>Under 120 min</option>
+            <option>120+ min</option>
+          </select>
+        </label>
+
+        <label class="login-field">
+          <span>Availability</span>
+          <select class="filter-select" name="availability">
+            <option>Any availability</option>
+            <option>Now showing</option>
+            <option>Coming soon</option>
+          </select>
+        </label>
+
+        <label class="login-field">
+          <span>Max price</span>
+          <select class="filter-select" name="price">
+            <option>Any price</option>
+            <option>Up to Rp 40.000</option>
+            <option>Up to Rp 50.000</option>
+          </select>
+        </label>
+
+        <label class="login-field">
+          <span>Sort by</span>
+          <select class="filter-select" name="sort">
+            <option>Featured</option>
+            <option>Lowest price</option>
+            <option>Newest</option>
+          </select>
+        </label>
+
+        <div class="login-field">
+          <span>Genre</span>
+          <div class="genre-chips">
+            <a class="genre-chip active" href="#">All genres</a>
+            <a class="genre-chip" href="#">Action</a>
+            <a class="genre-chip" href="#">Sci-Fi</a>
+            <a class="genre-chip" href="#">Adventure</a>
+            <a class="genre-chip" href="#">Drama</a>
+            <a class="genre-chip" href="#">Horror</a>
+            <a class="genre-chip" href="#">Animation</a>
+            <a class="genre-chip" href="#">Fantasy</a>
+          </div>
+        </div>
+      </aside>
+
+      <div>
+        <div class="movies-grid-3">
+          <article class="poster-card">
+            <div class="poster-top">
+              <img src="../assets/images/avengers-doomsday.jpg" alt="Avengers: Doomsday poster">
+              <span class="rating-pill">PG-13</span>
+            </div>
+            <div class="poster-body">
+              <div class="tag-row">
+                <span class="tag-chip">Sci-Fi</span>
+                <span class="tag-chip">Action</span>
+                <span class="tag-chip">+1</span>
+              </div>
+              <h3>Avengers: Doomsday</h3>
+              <p class="poster-desc">Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat.</p>
+              <div class="poster-foot">
+                <div>
+                  <small>From</small>
+                  <strong>Rp 40.000</strong>
+                </div>
+                <a class="btn-ticket" href="detail.html">Get Tickets →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="poster-card">
+            <div class="poster-top">
+              <img src="../assets/images/dune-part-three.jpg" alt="Dune: Part Three poster">
+              <span class="rating-pill">PG-13</span>
+            </div>
+            <div class="poster-body">
+              <div class="tag-row">
+                <span class="tag-chip">Sci-Fi</span>
+                <span class="tag-chip">Adventure</span>
+              </div>
+              <h3>Dune: Part Three</h3>
+              <p class="poster-desc">Twelve years after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must...</p>
+              <div class="poster-foot">
+                <div>
+                  <small>From</small>
+                  <strong>Rp 40.000</strong>
+                </div>
+                <a class="btn-ticket" href="detail.html">Get Tickets →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="poster-card">
+            <div class="poster-top">
+              <img src="../assets/images/spider-man-brand-new-day.jpg" alt="Spider-Man: Brand New Day poster">
+              <span class="rating-pill">PG-13</span>
+            </div>
+            <div class="poster-body">
+              <div class="tag-row">
+                <span class="tag-chip">Sci-Fi</span>
+                <span class="tag-chip">Action</span>
+                <span class="tag-chip">+1</span>
+              </div>
+              <h3>Spider-Man: Brand New Day</h3>
+              <p class="poster-desc">Fighting crime full-time as Spider-Man. In a world that doesn't remember him and the pressure of saving his c...</p>
+              <div class="poster-foot">
+                <div>
+                  <small>From</small>
+                  <strong>-</strong>
+                </div>
+                <a class="btn-ticket" href="detail.html">Get Tickets →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="poster-card">
+            <div class="poster-top">
+              <img src="../assets/images/project-hail-mary.jpg" alt="Project Hail Mary poster">
+              <span class="rating-pill">PG-13</span>
+            </div>
+            <div class="poster-body">
+              <div class="tag-row">
+                <span class="tag-chip">Sci-Fi</span>
+                <span class="tag-chip">Adventure</span>
+                <span class="tag-chip">+1</span>
+              </div>
+              <h3>Project Hail Mary</h3>
+              <p class="poster-desc">Science teacher Ryland Grace wakes up on a spaceship light-years from home with no recollection of who he...</p>
+              <div class="poster-foot">
+                <div>
+                  <small>From</small>
+                  <strong>Rp 50.000</strong>
+                </div>
+                <a class="btn-ticket" href="detail.html">Get Tickets →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="poster-card">
+            <div class="poster-top">
+              <img src="../assets/images/the-odyssey.jpg" alt="The Odyssey poster">
+              <span class="rating-pill">PG-13</span>
+            </div>
+            <div class="poster-body">
+              <div class="tag-row">
+                <span class="tag-chip">Adventure</span>
+                <span class="tag-chip">Action</span>
+              </div>
+              <h3>The Odyssey</h3>
+              <p class="poster-desc">Odysseus, the legendary King of Ithaca, embarks on a perilous journey home following the Trojan War.</p>
+              <div class="poster-foot">
+                <div>
+                  <small>From</small>
+                  <strong>Rp 40.000</strong>
+                </div>
+                <a class="btn-ticket" href="detail.html">Get Tickets →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="poster-card">
+            <div class="poster-top">
+              <img src="../assets/images/wildwood.jpg" alt="Wildwood poster">
+              <span class="rating-pill">PG</span>
+            </div>
+            <div class="poster-body">
+              <div class="tag-row">
+                <span class="tag-chip">Animation</span>
+                <span class="tag-chip">Fantasy</span>
+              </div>
+              <h3>Wildwood</h3>
+              <p class="poster-desc">Prue McKeel and her friend Curtis are pulled into a magical forest beyond the city limits to rescue her brother.</p>
+              <div class="poster-foot">
+                <div>
+                  <small>From</small>
+                  <strong>Rp 45.000</strong>
+                </div>
+                <a class="btn-ticket" href="detail.html">Get Tickets →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <nav class="pagination" aria-label="Pagination">
+          <a class="page-btn" href="#">‹</a>
+          <a class="page-btn active" href="#">1</a>
+          <a class="page-btn" href="#">2</a>
+          <a class="page-btn" href="#">3</a>
+          <span class="muted">…</span>
+          <a class="page-btn" href="#">9</a>
+          <a class="page-btn" href="#">›</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-top">
+      <div>
+        <div class="icon-row">
+          <img class="icon-img" src="../assets/icons/logo-footer.svg" alt="CinePop footer logo">
+          <strong>CinePop</strong>
+        </div>
+        <p>Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+
+      <div class="footer-cols">
+        <div>
+          <p><strong>Explore</strong></p>
+          <p>Now Showing</p>
+          <p>Browse all movies</p>
+          <p>Log in</p>
+          <p>Sign up</p>
+        </div>
+        <div>
+          <p><strong>Box Office</strong></p>
+          <p>Admin panel</p>
+          <p>Schedules</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 CinePop.</p>
+    </div>
+  </footer>
+</body>
+</html>
