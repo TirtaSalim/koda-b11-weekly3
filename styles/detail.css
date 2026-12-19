@@ -1,0 +1,487 @@
+
+.page-wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 20px 60px;
+}
+
+
+.detail-card {
+  background-color: #3a4645;
+  border: 1px solid #4e5d5c;
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  gap: 26px;
+  align-items: flex-start;
+}
+
+.poster-wrap {
+  position: relative;
+  width: 260px;
+  flex-shrink: 0;
+}
+
+.poster-wrap img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+.rating-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #f3efe6;
+  color: #232625;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-menu a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  color: #cfd5d3;
+}
+
+.nav-menu .btn-signup {
+  background-color: #ab8260;
+  color: #232827;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+
+
+.back-btn {
+  display: inline-block;
+  color: #c7c0b2;
+  text-decoration: none;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.chips span {
+  font-size: 12px;
+  color: #dfd6c3;
+  background-color: #2d3534;
+  border: 1px solid #4e5d5c;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.detail-info h1 {
+  font-size: 38px;
+  line-height: 1.1;
+  color: #f3efe6;
+  margin-bottom: 12px;
+}
+
+.info-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.info-pills span {
+  font-size: 12px;
+  color: #e7e3d8;
+  background-color: #2d3534;
+  border: 1px solid #596867;
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+
+.sinopsis {
+  color: #d6cfc0;
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 60ch;
+  margin-bottom: 18px;
+}
+
+.btn-brown {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #9c7251;
+  color: #20282A;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+
+.btn-gelap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #2d3534;
+  color: #dfd6c3;
+  border: 1px solid #596867;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-left: 8px;
+}
+
+/* judul tiap bagian */
+.blok {
+  margin-top: 38px;
+}
+
+.blok h2 {
+  font-size: 26px;
+  color: #f3efe6;
+  margin-bottom: 4px;
+}
+
+.blok-sub {
+  color: #c7c0b2;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+/* kotak jadwal tayang */
+.jadwal-box {
+  background-color: #dfd6c3;
+  color: #232625;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.hari-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.hari-list span {
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background-color: #ece5d5;
+  border: 1px solid #c5b9a2;
+}
+
+.hari-list .aktif {
+  background-color: #232625;
+  color: #f3efe6;
+  border-color: #232625;
+}
+
+.jam-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.jam-card {
+  background-color: #ece5d5;
+  border: 1px solid #c5b9a2;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.jam-card strong {
+  display: block;
+  font-size: 19px;
+  margin-bottom: 3px;
+}
+
+.jam-card p {
+  font-size: 13px;
+  color: #4f5755;
+  margin-bottom: 8px;
+}
+
+.jam-bawah {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.catatan-jadwal {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid #c5b9a2;
+  font-size: 13px;
+  color: #4f5755;
+}
+
+/* kotak kosong kalau belum ada jadwal */
+.kosong-box {
+  background-color: #dfd6c3;
+  color: #232625;
+  border-radius: 12px;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.ikon-kalender {
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  background-color: #c7b59a;
+  color: #5b4632;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.kosong-box h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.kosong-box p {
+  font-size: 14px;
+  color: #4f5755;
+  max-width: 42ch;
+  margin-bottom: 16px;
+}
+
+/* rekomendasi film di bawah */
+.marquee-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.marquee-card {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background-color: #3a4645;
+  border: 1px solid #4e5d5c;
+  border-radius: 10px;
+  padding: 10px;
+  text-decoration: none;
+  color: #f3efe6;
+}
+
+.marquee-card img {
+  width: 52px;
+  height: 76px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.marquee-card strong {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+.marquee-card small {
+  display: block;
+  font-size: 11px;
+  color: #c7c0b2;
+}
+
+.marquee-card span {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: #dfd6c3;
+}
+
+
+.footer-wrap {
+  background-color: #262e2d;
+  border-top: 1px solid #3a4645;
+  padding: 36px 24px 20px;
+  margin-top: 40px;
+}
+
+.footer-grid {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 28px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #f3efe6;
+  margin-bottom: 8px;
+}
+
+.footer-desc {
+  color: #b7b0a2;
+  font-size: 13px;
+  max-width: 34ch;
+  line-height: 1.5;
+}
+
+.footer-title {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: #9da6a4;
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+}
+
+.footer-links a {
+  color: #d6cfc0;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.footer-copy {
+  max-width: 1120px;
+  margin: 24px auto 0;
+  padding-top: 14px;
+  border-top: 1px solid #3a4645;
+  color: #8f9896;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .detail-card {
+    flex-direction: column;
+  }
+
+  .poster-wrap {
+    width: 220px;
+  }
+
+  .marquee-grid,
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .jam-grid,
+  .marquee-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.blok,
+.blok h2,
+.blok-sub {
+  background-color: transparent;
+  background-image: none;
+  color: #f3efe6;
+}
+
+.blok-sub {
+  color: #c7c0b2;
+}
+
+
+.marquee-grid .marquee-card,
+.marquee-grid .marquee-card:first-child {
+  background-color: #3a4645;
+  background-image: none;
+  border: 1px solid #4e5d5c;
+  color: #f3efe6;
+}
+
+/* Empty state card when no showtimes are available */
+.empty-box {
+  background-color: #dfd6c3;
+  color: #262d2c;
+  border-radius: 14px;
+  padding: 44px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.calendar-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 999px;
+  background-color: #9e7856;
+  color: #232827;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.empty-box h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #232827;
+  margin-bottom: 8px;
+}
+
+.empty-box p {
+  font-size: 14px;
+  color: #5c6361;
+  max-width: 44ch;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+
+.browse-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #9e7856;
+  color: #232827;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 11px 22px;
+  border-radius: 999px;
+  box-shadow: 0 3px 8px rgba(35, 40, 39, 0.16);
+}
+
+.browse-btn:hover {
+  background-color: #8f6948;
+}
+
+
