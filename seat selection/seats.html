@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>CinePop - Seat Selection</title> 
+  <link rel="stylesheet" href="../styles/base.css"> 
+  <link rel="stylesheet" href="../styles/seats.css"> 
+</head>
+<body>
+
+
+   <header class="navbar"> 
+    <a class="brand" href="../index.html"> 
+      <img src="../assets/icons/logo-header.svg" alt="CinePop" width="24" height="24"> 
+      <span>CinePop</span> 
+    </a>
+
+    <nav class="nav-menu"> 
+      <a class="btn-pill" href="index.html">
+    <img src="../assets/icons/icon-now-showing.svg" alt="" width="14" height="14">
+    Now Showing
+  </a>
+      <a href="../index.html#catalog"> 
+        <img src="../assets/icons/icon-search-header.svg" alt="" width="14" height="14"> 
+        Search movies
+      </a>
+      <a href="tickets.html"> 
+        <img src="../assets/icons/icon-admin-bookings.svg" alt="" width="14" height="14"> 
+        My Tickets
+      </a>
+      <a class="user-pill" href="profile.html"> 
+  <span class="user-avatar">B</span> 
+  <span class="user-meta"> 
+    <strong>Bruce</strong> 
+    <small>CUSTOMER</small> 
+  </span>
+  <img src="../assets/icons/icon-chevron-down.svg" alt="" width="14" height="14"> 
+</a>
+
+    </nav>
+  </header>
+
+
+  
+  <main class="seats-page"> 
+    <div class="seats-grid"> 
+
+      
+      <section class="seats-left"> 
+
+        
+        <div class="movie-banner"> 
+          <img class="movie-poster" src="../assets/images/avengers-doomsday.jpg" alt="Avengers: Doomsday"> 
+
+           <div class="movie-banner-info"> 
+            <div class="movie-meta-row"> 
+              <span class="meta-chip">
+                <img src="../assets/icons/icon-stat-showtimes.svg" alt="" width="12" height="12">
+                Tue, 22 Dec
+              </span>
+              <span class="meta-chip">
+                <img src="../assets/icons/clock-black.svg" alt="">
+                13:30</span>
+              <span class="meta-chip">PG-13</span>
+            </div>
+
+            <h1>Avengers: Doomsday</h1> 
+
+           <div class="movie-sub-row"> 
+              <span>
+                <img src="../assets/icons/tv-black.svg" alt="" width="13" height="13">
+                Studio 2 - Velvet Room
+              </span>
+              <span>
+                <img src="../assets/icons/clock-black.svg" alt="">
+                2h 32m</span>
+              <span>
+                <img src="../assets/icons/payment-black.svg" alt="" width="13" height="13">
+                Rp 40.000 / seat
+              </span>
+            </div>
+          </div>
+
+          <a class="back-movie-btn" href="detail.html"> 
+            <img src="../assets/icons/icon-arrow-left-sm.svg" alt="" width="13" height="13">
+            Movie
+          </a>
+        </div>
+
+        
+        <div class="seat-map-box"> 
+          <div class="seat-legend"> 
+            <span><i class="legend-box available"></i> Available</span>
+            <span><i class="legend-box selected"></i> Selected</span>
+            <span><i class="legend-box taken"></i> Taken</span>
+            <span>
+              <img src="../assets/icons/icon-admin-categories.svg" alt="" width="13" height="13">
+              Max 8 seats
+            </span>
+          </div>
+
+          <div class="screen-bar">SCREEN</div> 
+
+          <div class="seat-rows"> 
+            
+            <div class="seat-row">
+              <span class="row-label">A</span>
+              <div class="seat-group">
+                <button type="button" class="seat-btn">1</button>
+                <button type="button" class="seat-btn">2</button>
+                <button type="button" class="seat-btn">3</button>
+                <button type="button" class="seat-btn">4</button>
+                <button type="button" class="seat-btn is-taken" disabled>x</button>
+              </div>
+              <div class="seat-aisle"></div>
+              <div class="seat-group">
+                <button type="button" class="seat-btn is-taken" disabled>x</button>
+                <button type="button" class="seat-btn">7</button>
+                <button type="button" class="seat-btn">8</button>
+                <button type="button" class="seat-btn">9</button>
+                <button type="button" class="seat-btn">10</button>
+              </div>
+            </div>
+
+          
+            <div class="seat-row">
+              <span class="row-label">B</span>
+              <div class="seat-group">
+                <button type="button" class="seat-btn">1</button>
+                <button type="button" class="seat-btn">2</button>
+                <button type="button" class="seat-btn">3</button>
+                <button type="button" class="seat-btn">4</button>
+                <button type="button" class="seat-btn">5</button>
+              </div>
+              <div class="seat-aisle"></div>
+              <div class="seat-group">
+                <button type="button" class="seat-btn">6</button>
+                <button type="button" class="seat-btn">7</button>
+                <button type="button" class="seat-btn">8</button>
+                <button type="button" class="seat-btn">9</button>
+                <button type="button" class="seat-btn">10</button>
+              </div>
+            </div>
+
+            
+            <div class="seat-row">
+              <span class="row-label">C</span>
+              <div class="seat-group">
+                <button type="button" class="seat-btn">1</button>
+                <button type="button" class="seat-btn">2</button>
+                <button type="button" class="seat-btn">3</button>
+                <button type="button" class="seat-btn">4</button>
+                <button type="button" class="seat-btn">5</button>
+              </div>
+              <div class="seat-aisle"></div>
+              <div class="seat-group">
+                <button type="button" class="seat-btn">6</button>
+                <button type="button" class="seat-btn">7</button>
+                <button type="button" class="seat-btn">8</button>
+                <button type="button" class="seat-btn">9</button>
+                <button type="button" class="seat-btn">10</button>
+              </div>
+            </div>
+
+          
+            <div class="seat-row">
+              <span class="row-label">D</span>
+              <div class="seat-group">
+                <button type="button" class="seat-btn">1</button>
+                <button type="button" class="seat-btn">2</button>
+                <button type="button" class="seat-btn">3</button>
+                <button type="button" class="seat-btn">4</button>
+                <button type="button" class="seat-btn">5</button>
+              </div>
+              <div class="seat-aisle"></div>
+              <div class="seat-group">
+                <button type="button" class="seat-btn">6</button>
+                <button type="button" class="seat-btn ">7</button>
+                <button type="button" class="seat-btn">8</button>
+                <button type="button" class="seat-btn">9</button>
+                <button type="button" class="seat-btn">10</button>
+              </div>
+            </div>
+
+            
+            <div class="seat-row">
+              <span class="row-label">E</span>
+              <div class="seat-group">
+                <button type="button" class="seat-btn">1</button>
+                <button type="button" class="seat-btn">2</button>
+                <button type="button" class="seat-btn">3</button>
+                <button type="button" class="seat-btn">4</button>
+                <button type="button" class="seat-btn">5</button>
+              </div>
+              <div class="seat-aisle"></div>
+              <div class="seat-group">
+                <button type="button" class="seat-btn">6</button>
+                <button type="button" class="seat-btn">7</button>
+                <button type="button" class="seat-btn">8</button>
+                <button type="button" class="seat-btn">9</button>
+                <button type="button" class="seat-btn">10</button>
+              </div>
+            </div>
+
+            
+            <div class="seat-row">
+              <span class="row-label">F</span>
+              <div class="seat-group">
+                <button type="button" class="seat-btn">1</button>
+                <button type="button" class="seat-btn">2</button>
+                <button type="button" class="seat-btn">3</button>
+                <button type="button" class="seat-btn">4</button>
+                <button type="button" class="seat-btn">5</button>
+              </div>
+              <div class="seat-aisle"></div>
+              <div class="seat-group">
+                <button type="button" class="seat-btn">6</button>
+                <button type="button" class="seat-btn">7</button>
+                <button type="button" class="seat-btn">8</button>
+                <button type="button" class="seat-btn">9</button>
+                <button type="button" class="seat-btn">10</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="seat-hint">1 of 8 seats selected. Prices are per seat.</p> 
+        </div>
+      </section>
+
+      
+      <aside class="order-card"> 
+        <div class="order-head"> 
+          <div class="order-title-row">
+            <img src="../assets/icons/ticket.svg" alt="" width="16" height="16">
+            <h2>Your order</h2>
+          </div>
+        </div>
+
+        <div class="order-lines"> 
+          <div class="order-line">
+            <span>Seats (0 × Rp 40.000)</span>
+            <strong>Rp 0</strong>
+          </div>
+          <div class="order-line">
+            <span>Promo discount</span>
+            <strong>Rp 0</strong>
+          </div>
+        </div>
+
+        <hr class="order-divider"> 
+
+        <div class="order-total"> 
+          <span>Total</span>
+          <strong>Rp 0</strong>
+        </div>
+
+        <form class="promo-form" action="#"> 
+          <input type="text" class="promo-input" placeholder="Promo code" aria-label="Promo code">
+          <button type="submit" class="promo-apply-btn">Apply</button>
+        </form>
+
+        <div class="promo-try-row">
+  <span>Try:</span> 
+  <span class="promo-chip"> 
+    <img src="../assets/icons/icon-admin-promos.svg" alt="" width="12" height="12">  POPCORN10</span>
+  <span class="promo-chip"> 
+    <img src="../assets/icons/ticket.svg" alt="" width="12" height="12"> HEMAT15</span>
+</div>
+
+        <a class="continue-btn" href="payment.html"> 
+          Select seats to continue
+        </a>
+
+        <p class="order-footnote"> 
+          <img src="../assets/icons/bruce.svg" alt="" width="13" height="13">
+          Payment comes next: choose a payment method on the payment page.
+        </p>
+      </aside>
+
+    </div>
+  </main>
+
+   <footer class="footer-wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img class="icon-img" src="../assets/icons/logo-header.svg" alt="CinePop logo">
+          <strong>CinePop</strong>
+        </div>
+        <p class="footer-desc">Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <p class="footer-title">EXPLORE</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Now Showing</a></li>
+          <li><a href="index.html#all">Browse all movies</a></li>
+          <li><a href="../auth/login.html">Log in</a></li>
+          <li><a href="../auth/register.html">Sign up</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">BOX OFFICE</p>
+        <ul class="footer-links">
+          <li><a href="#">Admin panel</a></li>
+          <li><a href="#">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 CinePop.</div>
+  </footer>
+
+</body>
+</html>

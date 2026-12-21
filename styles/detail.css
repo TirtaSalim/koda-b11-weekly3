@@ -150,7 +150,7 @@
   margin-left: 8px;
 }
 
-/* judul tiap bagian */
+
 .blok {
   margin-top: 38px;
 }
@@ -167,7 +167,7 @@
   margin-bottom: 14px;
 }
 
-/* kotak jadwal tayang */
+
 .jadwal-box {
   background-color: #dfd6c3;
   color: #232625;
@@ -236,7 +236,6 @@
   color: #4f5755;
 }
 
-/* kotak kosong kalau belum ada jadwal */
 .kosong-box {
   background-color: #dfd6c3;
   color: #232625;
@@ -272,7 +271,7 @@
   margin-bottom: 16px;
 }
 
-/* rekomendasi film di bawah */
+
 .marquee-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -426,7 +425,7 @@
   color: #f3efe6;
 }
 
-/* Empty state card when no showtimes are available */
+
 .empty-box {
   background-color: #dfd6c3;
   color: #262d2c;
