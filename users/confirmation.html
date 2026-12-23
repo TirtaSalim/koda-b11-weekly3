@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinePop - Payment Confirmed</title>
+  <link rel="stylesheet" href="../styles/base.css">
+  <link rel="stylesheet" href="../styles/seats.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="brand" href="../index.html">
+      <img src="../assets/icons/logo-header.svg" alt="CinePop" width="24" height="24">
+      <span>CinePop</span>
+    </a>
+
+    <nav class="nav-menu">
+      <a class="btn-pill" href="../index.html">
+        <img src="../assets/icons/icon-now-showing.svg" alt="" width="14" height="14">
+        Now Showing
+      </a>
+      <a href="../index.html#catalog">
+        <img src="../assets/icons/icon-search-header.svg" alt="" width="14" height="14">
+        Search movies
+      </a>
+      <a href="tickets.html">
+        <img src="../assets/icons/icon-admin-bookings.svg" alt="" width="14" height="14">
+        My Tickets
+      </a>
+      <a class="user-pill" href="profile.html">
+        <span class="user-avatar">B</span>
+        <span class="user-meta">
+          <strong>Bruce</strong>
+          <small>CUSTOMER</small>
+        </span>
+        <img src="../assets/icons/icon-chevron-down.svg" alt="" width="14" height="14">
+      </a>
+    </nav>
+  </header>
+
+  <main class="confirm-page">
+    <div class="confirm-hero">
+      <div class="confirm-check">✓</div>
+      <h1>Payment confirmed!</h1>
+      <p>Booking <strong>CP-DNKMN9</strong> is confirmed with Card. 2 seats at 12:30.</p>
+    </div>
+
+    <article class="confirm-ticket">
+      <div class="confirm-ticket-head">
+        <div>
+          <h2>Avengers: Doomsday</h2>
+          <p>TUE, 22 DEC · 12:30</p>
+        </div>
+        <span class="confirm-badge">
+          <img src="../assets/icons/ceklis-lingkaran.svg" alt="">
+          Confirmed</span>
+      </div>
+
+      <div class="confirm-ticket-body">
+        <div>
+          <span class="confirm-label">
+            <img src="../assets/icons/ticket.svg" alt=" icon ticket" width="12" height="12">
+            Booking code</span>
+          <strong class="confirm-code">CP-DNKMN9</strong>
+        </div>
+
+        <div class="confirm-grid">
+          <div>
+            <span class="confirm-label">
+              <img src="../assets/icons/date.svg" alt="date">
+              Date</span>
+            <strong>Tuesday, 22 December 2026</strong>
+          </div>
+          <div>
+            <span class="confirm-label">
+              <img src="../assets/icons/clock-black.svg" alt="clock icon" width="12" height="12">
+              Showtime</span>
+            <strong>12:30</strong>
+          </div>
+          <div>
+            <span class="confirm-label">
+              <img src="../assets/icons/tv-black.svg" alt="stuios icon" width="12" height="12">
+              Studio</span>
+            <strong>Studio 2 - Velvet Room</strong>
+          </div>
+          <div>
+            <span class="confirm-label">
+              <img src="../assets/icons/payment-black.svg" alt="icon payment" width="12" height="12">
+              Total paid</span>
+            <strong>Rp 72.000</strong>
+          </div>
+          <div class="confirm-full">
+            <span class="confirm-label">
+              <img src="../assets/icons/payment-black.svg" alt="payment" width="12" height="12" >
+              Payment method</span>
+            <strong>Card</strong>
+          </div>
+          <div class="confirm-full">
+            <span class="confirm-label">
+              <img src="../assets/icons/payment-besar.svg" alt="" width="12" height="12">
+              Seats</span>
+            <div class="seat-badge-list">
+              <span class="seat-badge">D4</span>
+              <span class="seat-badge">D5</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="confirm-summary">
+          <span>2 seats × Rp 40.000 · POPCORN10 - Rp 8.000</span>
+          <strong>Rp 72.000</strong>
+        </div>
+
+        <div class="confirm-barcode-box">
+          <div class="confirm-barcode"></div>
+          <p>Show this code at the door and arrive 10 minutes before showtime.</p>
+        </div>
+      </div>
+    </article>
+
+    <div class="confirm-actions">
+      <a class="confirm-btn-main" href="tickets.html">
+        <img src="../assets/icons/ticket-black.svg" alt="" width="12" height="12">
+        My Tickets</a>
+      <button type="button" class="confirm-btn-print" onclick="window.print()">
+        <img src="../assets/icons/print.svg" alt="">
+        Print ticket</button>
+      <a class="confirm-btn-back" href="../home-page.html">← Back to movies</a>
+    </div>
+  </main>
+
+  <footer class="footer-wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img class="icon-img" src="../assets/icons/logo-footer.svg" alt="CinePop logo">
+          <strong>CinePop</strong>
+        </div>
+        <p class="footer-desc">Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <p class="footer-title">EXPLORE</p>
+        <ul class="footer-links">
+          <li><a href="../index.html">Now Showing</a></li>
+          <li><a href="../index.html#catalog">Browse all movies</a></li>
+          <li><a href="tickets.html">My Tickets</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">BOX OFFICE</p>
+        <ul class="footer-links">
+          <li><a href="#">Admin panel</a></li>
+          <li><a href="#">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 CinePop.</div>
+  </footer>
+</body>
+</html>
