@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinePop - Your Profile</title>
+  <link rel="stylesheet" href="../styles/base.css">
+  <link rel="stylesheet" href="../styles/seats.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="brand" href="../index.html">
+      <img src="../assets/icons/logo-header.svg" alt="CinePop" width="24" height="24">
+      <span>CinePop</span>
+    </a>
+
+    <nav class="nav-menu">
+      <a href="../index.html">
+        <img src="../assets/icons/icon-now-showing.svg" alt="" width="14" height="14">
+        Now Showing
+      </a>
+      <a href="../index.html#catalog">
+        <img src="../assets/icons/icon-search-header.svg" alt="" width="14" height="14">
+        Search movies
+      </a>
+      <a href="tickets.html">
+        <img src="../assets/icons/icon-stat-tickets.svg" alt="" width="14" height="14">
+        My Tickets
+      </a>
+
+       <div class="user-menu" style="position: relative; display: inline-block;">
+  <button type="button" class="user-pill user-pill-btn" style="cursor: pointer; font: inherit;">
+    <span class="user-avatar">B</span>
+    <span class="user-meta">
+      <strong>Bruce</strong>
+      <small>CUSTOMER</small>
+    </span>
+    <img src="../assets/icons/icon-chevron-down.svg" alt="" width="14" height="14">
+  </button>
+
+  <div class="user-dropdown" style="display: flex; flex-direction: column; gap: 3px; position: absolute; top: 100%; right: 0; margin-top: 6px; min-width: 170px; padding: 6px; border-radius: 14px; background-color: #242c2b; border: 1px solid #485453; box-shadow: 0 10px 22px rgba(0, 0, 0, 0.35); z-index: 50;">
+    <a href="profile.html" class="user-dropdown-item" style="display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 9px; background-color: #3e3a33; color: #e7e3d8; text-decoration: none; font-size: 13px; font-weight: 500;">
+      <img src="../assets/icons/user-white.svg" alt="" width="14" height="14">
+      <span>Profile</span>
+    </a>
+    <a href="../index.html" class="user-dropdown-item" style="display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 9px; color: #e7e3d8; text-decoration: none; font-size: 13px; font-weight: 500;">
+      <img src="../assets/icons/icon-login-header.svg" alt="" width="14" height="14">
+      <span>Log out</span>
+    </a>
+  </div>
+</div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="profile-page">
+    <section class="profile-header">
+      <div class="profile-title-group">
+        <span class="tickets-tag">
+          <img src="../assets/icons/user-white.svg" alt="" width="12" height="12">
+          MY ACCOUNT
+        </span>
+        <h1>Your profile</h1>
+        <p class="profile-subtitle">Update your personal details, photo, email address, and password.</p>
+      </div>
+
+      <a class="back-movie-btn" href="../index.html" style="background-color: #3a4242; color: #dfd6c3; border: 1px solid #6b7271;">← Back to movies</a>
+
+    </section>
+
+    <section class="profile-grid">
+      <aside class="profile-side-card">
+        <div class="profile-avatar-big">B</div>
+        <h2>Bruce</h2>
+        <p class="profile-email-text">bruce@cinepop.net</p>
+        <span class="profile-role-badge">
+            <img src="../assets/icons/user.svg" alt="">
+            Customer</span>
+
+        <hr class="profile-divider">
+
+        <div class="profile-member-box">
+          <small>
+            <img src="../assets/icons/date.svg" alt="">
+            MEMBER SINCE</small>
+          <strong>Thu, 17 Dec 2026</strong>
+        </div>
+      </aside>
+
+      <div class="profile-forms">
+        <section class="profile-card">
+          <div class="profile-card-head">
+            <h2>
+                <img src="../assets/icons/user.svg" alt="" width="15" height="15">
+                Personal info</h2>
+            <p>Your name, phone number, and profile photo.</p>
+          </div>
+
+          <div class="profile-photo-box">
+            <div class="profile-avatar-mid">B</div>
+            <div class="profile-photo-meta">
+              <strong>Profile photo</strong>
+              <small>PNG, JPEG, or WebP up to 5 MB. Your photo is cropped to a square.</small>
+              <div class="profile-photo-actions">
+                <button type="button" class="profile-btn-brown">
+                    <img src="../assets/icons/upload.svg" alt="">
+                    Upload photo</button>
+                <button type="button" class="profile-btn-light">
+                    <img src="../assets/icons/remove.svg" alt="">
+                    Remove photo</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-field">
+            <label for="fullName">Full name</label>
+            <input id="fullName" type="text" value="Bruce">
+            <small>Between 2 and 60 characters.</small>
+          </div>
+
+          <div class="profile-field">
+            <label for="phoneNumber">Phone number (optional)</label>
+            <input id="phoneNumber" type="text" placeholder="e.g. +62 812-3456-7890">
+            <small>Digits, spaces, +, and - are allowed. Leave empty to remove it.</small>
+          </div>
+
+          <button type="button" class="profile-btn-brown">
+            <img src="../assets/icons/save.svg" alt="">
+            Save personal info</button>
+        </section>
+
+        <section class="profile-card">
+          <div class="profile-card-head">
+            <h2>
+                <img src="../assets/icons/email.svg" alt="" width="15" height="15">
+                Email address</h2>
+            <p>Change the email address you use to sign in.</p>
+          </div>
+
+          <div class="profile-field">
+            <label for="currentEmail">Current email</label>
+            <input id="currentEmail" type="email" value="bruce@cinepop.net" readonly>
+          </div>
+
+          <div class="profile-field">
+            <label for="newEmail">New email address</label>
+            <input id="newEmail" type="email" placeholder="you@example.com">
+            <small>You will use this email to log in from now on.</small>
+          </div>
+
+          <div class="profile-field">
+            <label for="emailPassword">Current password</label>
+            <input id="emailPassword" type="password" placeholder="Your current password">
+          </div>
+
+          <button type="button" class="profile-btn-brown">
+            <img src="../assets/icons/email-black.svg" alt="">
+            Update email</button>
+        </section>
+
+        <section class="profile-card">
+          <div class="profile-card-head">
+            <h2>
+                <img src="../assets/icons/password.svg" alt="" width="15" height="15">
+                Password</h2>
+            <p>Choose a new password for your account.</p>
+          </div>
+
+          <div class="profile-field">
+            <label for="oldPassword">Current password</label>
+            <input id="oldPassword" type="password" placeholder="Your current password">
+          </div>
+
+          <div class="profile-field">
+            <label for="newPassword">New password</label>
+            <input id="newPassword" type="password" placeholder="At least 6 characters">
+            <small>Use at least 6 characters.</small>
+          </div>
+
+          <div class="profile-field">
+            <label for="confirmPassword">Confirm new password</label>
+            <input id="confirmPassword" type="password" placeholder="Repeat your new password">
+          </div>
+
+          <button type="button" class="profile-btn-brown">
+            <img src="../assets/icons/now-showing-black.svg" alt="" height="13" width="13">
+            Update password</button>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img class="icon-img" src="../assets/icons/logo-footer.svg" alt="CinePop logo">
+          <strong>CinePop</strong>
+        </div>
+        <p class="footer-desc">Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <p class="footer-title">EXPLORE</p>
+        <ul class="footer-links">
+          <li><a href="../index.html">Now Showing</a></li>
+          <li><a href="../index.html#catalog">Browse all movies</a></li>
+          <li><a href="tickets.html">My Tickets</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">BOX OFFICE</p>
+        <ul class="footer-links">
+          <li><a href="#">Admin panel</a></li>
+          <li><a href="#">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 CinePop.</div>
+  </footer>
+</body>
+</html>
