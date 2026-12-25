@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinePop - Admin Movies</title>
+  <link rel="stylesheet" href="../../styles/base.css">
+  <link rel="stylesheet" href="../../styles/admin.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="brand" href="../../index.html">
+      <img src="../../assets/icons/logo-header.svg" alt="CinePop" width="24" height="24">
+      <span>CinePop</span>
+    </a>
+
+    <nav class="nav-menu">
+      <a href="../../index.html">
+        <img src="../../assets/icons/icon-now-showing.svg" alt="" width="14" height="14">
+        Now Showing
+      </a>
+      <a href="../../index.html#catalog">
+        <img src="../../assets/icons/icon-search-header.svg" alt="" width="14" height="14">
+        Search movies
+      </a>
+      <a class="btn-pill" href="../dashboard/index.html">
+        <img src="../../assets/icons/admin-panel.svg" alt="" width="14" height="14">
+        Admin panel
+      </a>
+      <a class="user-pill" href="../../pages/profile.html">
+        <span class="user-avatar">A</span>
+        <span class="user-meta">
+          <strong>Administrator</strong>
+          <small>ADMIN</small>
+        </span>
+        <img src="../../assets/icons/icon-chevron-down.svg" alt="" width="14" height="14">
+      </a>
+    </nav>
+  </header>
+
+  <main class="admin-layout">
+    <aside class="admin-sidebar">
+      <div class="sidebar-brand">
+        <small>BOX OFFICE</small>
+        <strong>CinePop</strong>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a class="sidebar-link " href="dashboard.html">
+          <span>
+            <img src="../../assets/icons/icon-admin-nav.svg" alt="icon dashboard" height="12" width="12">
+            Dashboard</span>
+        </a>
+        <a class="sidebar-link is-active" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-movies.svg" alt="icon showing" width="12" height="12">
+            Movies</span>
+          <span class="sidebar-count">14</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-categories.svg" alt="icon category" width="12" height="12">
+            Categories</span>
+          <span class="sidebar-count">11</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-studios.svg" alt="icon studio" height="12" width="12">
+            Studios</span>
+          <span class="sidebar-count">2</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-schedules.svg" alt="icon schedule" width="12" height="12">
+            Schedules</span>
+          <span class="sidebar-count">40</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-promos.svg" alt="icon promo" width="12" height="12">
+            Promos</span>
+          <span class="sidebar-count">3</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-bookings.svg" alt="icon booking" width="12" height="12">
+            Bookings</span>
+          <span class="sidebar-count">4</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/user-white.svg" alt="user icon" width="12" height="12">
+            Users</span>
+          <span class="sidebar-count">2</span>
+        </a>
+      </nav>
+      <p class="sidebar-note">Signed in as admin</p>
+    </aside>
+
+    <section class="admin-main">
+      <div class="admin-header">
+        <div>
+          <h1>Movies</h1>
+          <p>Add films to the marquee, edit their details, or hide them from customers.</p>
+        </div>
+
+        <a class="admin-btn-brown" href="#">+ Add movie</a>
+      </div>
+
+      <section class="admin-card">
+        <div class="promo-card-head">
+          <h2>All movies</h2>
+          <p>50 titles in the catalog</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="admin-table movies-table">
+            <thead>
+              <tr>
+                <th>MOVIE</th>
+                <th>CATEGORIES</th>
+                <th>SHOWTIMES</th>
+                <th>ACTIONS</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="movie-cell">
+                    <img class="movie-poster" src="../../assets/images/hope.jpg" alt="Hope">
+                    <div>
+                      <strong>Hope</strong>
+                      <small>R · 2h 37m</small>
+                      <span class="movie-status">Visible</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="movie-tags">
+                    <span class="tag-pill is-green">
+                      <img src="../../assets/icons/sci.svg" alt="sci icon">
+                      Sci-Fi</span>
+                    <span class="tag-pill is-green">
+                      <img src="../../assets/icons/thiler.svg" alt="">
+                      Thriller</span>
+                    <span class="tag-pill is-gray">+1</span>
+                  </div>
+                </td>
+                <td><span class="showtime-pill is-muted">No showtimes</span></td>
+                <td>
+                  <div class="movie-actions">
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/view-page.svg" alt=" view page icon">
+                      View page</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit icon">
+                      Edit</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/hide.svg" alt="hide icon">
+                      Hide</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="movie-cell">
+                    <img class="movie-poster" src="../../assets/images/harry-potter-philosophers-stone.jpg" alt="Harry Potter and the Philosopher's Stone">
+                    <div>
+                      <strong>Harry Potter and the Philosopher's Stone</strong>
+                      <small>PG · 2h 32m</small>
+                      <span class="movie-status">Visible</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="movie-tags">
+                    <span class="tag-pill is-blue">
+                      <img src="../../assets/icons/kompas-adventur.svg" alt="">
+                      Adventure</span>
+                  </div>
+                </td>
+                <td><span class="showtime-pill is-brown">1 upcoming</span></td>
+                <td>
+                  <div class="movie-actions">
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/view-page.svg" alt=" view page icon">
+                      View page</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit icon">
+                      Edit</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/hide.svg" alt="hide icon">
+                      Hide</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="movie-cell">
+                    <img class="movie-poster" src="../../assets/images/hexed.jpg" alt="Hexed">
+                    <div>
+                      <strong>Hexed</strong>
+                      <small>PG · 1h 45m</small>
+                      <span class="movie-status">Visible</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="movie-tags">
+                    <span class="tag-pill is-pink">
+                      <img src="../../assets/icons/animation.svg" alt="animation">
+                      Animation</span>
+                    <span class="tag-pill is-blue">
+                      <img src="../../assets/icons/horor.svg" alt="horor">
+                      Adventure</span>
+                    <span class="tag-pill is-gray">+1</span>
+                  </div>
+                </td>
+                <td><span class="showtime-pill is-brown">1 upcoming</span></td>
+                <td>
+                  <div class="movie-actions">
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/view-page.svg" alt=" view page icon">
+                      View page</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit icon">
+                      Edit</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/hide.svg" alt="hide icon">
+                      Hide</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="movie-cell">
+                    <img class="movie-poster" src="../../assets/images/godzilla-minus-zero.jpg" alt="Godzilla Minus Zero">
+                    <div>
+                      <strong>Godzilla Minus Zero</strong>
+                      <small>R · 2h 18m</small>
+                      <span class="movie-status">Visible</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="movie-tags">
+                    <span class="tag-pill is-green">S
+                      <img src="../../assets/icons/sci.svg" alt="sci">
+                      Sci-Fi</span>
+                    <span class="tag-pill is-gray">
+                      <img src="../../assets/icons/horor.svg" alt="">
+                      Horror</span>
+                    <span class="tag-pill is-gray">+1</span>
+                  </div>
+                </td>
+                <td><span class="showtime-pill is-brown">1 upcoming</span></td>
+                <td>
+                  <div class="movie-actions">
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/view-page.svg" alt=" view page icon">
+                      View page</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit icon">
+                      Edit</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/hide.svg" alt="hide icon">
+                      Hide</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="movie-cell">
+                    <img class="movie-poster" src="../../assets/images/inherit.jpg" alt="Inherit">
+                    <div>
+                      <strong>Inherit</strong>
+                      <small>NR · 2h 8m</small>
+                      <span class="movie-status">Visible</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="movie-tags">
+                    <span class="tag-pill is-gray">
+                      <img src="../../assets/icons/horor.svg" alt="horor">
+                      Horror</span>
+                    <span class="tag-pill is-green">
+                      <img src="../../assets/icons/thiler.svg" alt="Thriller">
+                      Thriller</span>
+                  </div>
+                </td>
+                <td><span class="showtime-pill is-brown">1 upcoming</span></td>
+                <td>
+                  <div class="movie-actions">
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/view-page.svg" alt=" view page icon">
+                      View page</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit icon">
+                      Edit</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/hide.svg" alt="hide icon">
+                      Hide</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="movie-cell">
+                    <img class="movie-poster" src="../../assets/images/avengers-endgame.jpg" alt="Avengers: Endgame">
+                    <div>
+                      <strong>Avengers: Endgame</strong>
+                      <small>PG-13 · 3h 1m</small>
+                      <span class="movie-status">Visible</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="movie-tags">
+                    <span class="tag-pill is-blue">
+                      <img src="../../assets/icons/kompas-adventur.svg" alt="Adventure">
+                      Adventure</span>
+                    <span class="tag-pill is-green">
+                      <img src="../../assets/icons/sci.svg" alt="Sci-Fi">
+                      Sci-Fi</span>
+                    <span class="tag-pill is-gray">+1</span>
+                  </div>
+                </td>
+                <td><span class="showtime-pill is-muted">No showtimes</span></td>
+                <td>
+                  <div class="movie-actions">
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/view-page.svg" alt=" view page icon">
+                      View page</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit icon">
+                      Edit</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/hide.svg" alt="hide icon">
+                      Hide</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="movie-cell">
+                    <img class="movie-poster" src="../../assets/images/fantastic-4-first-steps.jpg" alt="The Fantastic 4: First Steps">
+                    <div>
+                      <strong>The Fantastic 4: First Steps</strong>
+                      <small>PG-13 · 1h 55m</small>
+                      <span class="movie-status">Visible</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="movie-tags">
+                    <span class="tag-pill is-green">
+                      <img src="../../assets/icons/sci.svg" alt="Sci-fi">
+                      Sci-Fi</span>
+                    <span class="tag-pill is-blue">
+                      <img src="../../assets/icons/kompas-adventur.svg" alt="Adventure">
+                      Adventure</span>
+                    <span class="tag-pill is-gray">+1</span>
+                  </div>
+                </td>
+                <td><span class="showtime-pill is-brown">1 upcoming</span></td>
+                <td>
+                  <div class="movie-actions">
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/view-page.svg" alt=" view page icon">
+                      View page</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit icon">
+                      Edit</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/hide.svg" alt="hide icon">
+                      Hide</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="movie-cell">
+                    <img class="movie-poster" src="../../assets/images/ramayana-rise-of-a-legend.jpg" alt="Ramayana: Rise of a Legend">
+                    <div>
+                      <strong>Ramayana: Rise of a Legend</strong>
+                      <small>PG-13 · 2h 19m</small>
+                      <span class="movie-status">Visible</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="movie-tags">
+                    <span class="tag-pill is-brown">
+                      <img src="../../assets/icons/petir-action.svg" alt="Action">
+                      Action</span>
+                    <span class="tag-pill is-blue">
+                      <img src="../../assets/icons/kompas-adventur.svg" alt="Adventure">
+                      Adventure</span>
+                    <span class="tag-pill is-gray">+1</span>
+                  </div>
+                </td>
+                <td><span class="showtime-pill is-brown">1 upcoming</span></td>
+                <td>
+                 <div class="movie-actions">
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/view-page.svg" alt=" view page icon">
+                      View page</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit icon">
+                      Edit</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/hide.svg" alt="hide icon">
+                      Hide</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="movie-cell">
+                    <img class="movie-poster" src="../../assets/images/sex-and-the-single-girl.jpg" alt="Sex and the Single Girl">
+                    <div>
+                      <strong>Sex and the Single Girl</strong>
+                      <small>NR · 1h 50m</small>
+                      <span class="movie-status">Visible</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="movie-tags">
+                    <span class="tag-pill is-gray">
+                      <img src="../../assets/icons/comedy.svg" alt="Comedy">
+                      Comedy</span>
+                    <span class="tag-pill is-brown">
+                      <img src="../../assets/icons/romance.svg" alt="Romance">
+                      Romance</span>
+                  </div>
+                </td>
+                <td><span class="showtime-pill is-brown">1 upcoming</span></td>
+                <td>
+                  <div class="movie-actions">
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/view-page.svg" alt=" view page icon">
+                      View page</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit icon">
+                      Edit</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/hide.svg" alt="hide icon">
+                      Hide</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="movie-cell">
+                    <img class="movie-poster" src="../../assets/images/the-godfather.jpg" alt="The Godfather">
+                    <div>
+                      <strong>The Godfather</strong>
+                      <small>R · 2h 55m</small>
+                      <span class="movie-status">Visible</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="movie-tags">
+                    <span class="tag-pill is-gray">
+                      <img src="../../assets/icons/drama.svg" alt="Drama">
+                      Drama</span>
+                    <span class="tag-pill is-gray">
+                      <img src="../../assets/icons/crime.svg" alt="Crime">
+                      Crime</span>
+                  </div>
+                </td>
+                <td><span class="showtime-pill is-brown">1 upcoming</span></td>
+                <td>
+                  <div class="movie-actions">
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/view-page.svg" alt=" view page icon">
+                      View page</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit icon">
+                      Edit</button>
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/hide.svg" alt="hide icon">
+                      Hide</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <nav class="movie-pagination" aria-label="Pagination">
+          <a href="#" class="page-btn"><</a>
+          <a href="#" class="page-btn is-active">1</a>
+          <a href="#" class="page-btn">2</a>
+          <a href="#" class="page-btn">3</a>
+          <a href="#" class="page-btn">4</a>
+          <a href="#" class="page-btn">5</a>
+          <a href="#" class="page-btn">></a>
+        </nav>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer-wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img class="icon-img" src="../../assets/icons/logo-footer.svg" alt="CinePop logo">
+          <strong>CinePop</strong>
+        </div>
+        <p class="footer-desc">Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <p class="footer-title">EXPLORE</p>
+        <ul class="footer-links">
+          <li><a href="../../index.html">Now Showing</a></li>
+          <li><a href="../../index.html#catalog">Browse all movies</a></li>
+          <li><a href="../dashboard/index.html">Admin dashboard</a></li>
+          <li><a href="../bookings/index.html">Bookings</a></li>
+          <li><a href="../../pages/profile.html">Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">BOX OFFICE</p>
+        <ul class="footer-links">
+          <li><a href="../dashboard/index.html">Admin panel</a></li>
+          <li><a href="../schedules/index.html">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 CinePop.</div>
+  </footer>
+
+</body>
+</html>
