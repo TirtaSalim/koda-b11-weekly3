@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinePop - Admin Promos</title>
+  <link rel="stylesheet" href="../../styles/base.css">
+  <link rel="stylesheet" href="../../styles/admin.css">
+</head>
+<body>
+
+    <header class="navbar">
+  <a class="brand" href="../../index.html">
+    <img src="../../assets/icons/logo-header.svg" alt="CinePop" width="24" height="24">
+    <span>CinePop</span>
+  </a>
+
+  <nav class="nav-menu" aria-label="Primary navigation">
+    <a class="nav-link" href="../../index.html">
+      <img src="../../assets/icons/icon-now-showing.svg" alt="" width="16" height="16">
+      <span>Now Showing</span>
+    </a>
+
+    <a class="nav-link" href="../../index.html#catalog">
+      <img src="../../assets/icons/icon-search-header.svg" alt="" width="16" height="16">
+      <span>Search movies</span>
+    </a>
+
+    <a class="nav-admin-pill" href="../dashboard/index.html">
+      <img src="../../assets/icons/admin-panel.svg" alt="" width="16" height="16">
+      <span>Admin panel</span>
+    </a>
+
+    <a class="user-pill" href="../../pages/profile.html">
+      <span class="user-avatar">A</span>
+      <span class="user-meta">
+        <strong>Administrator</strong>
+        <small>ADMIN</small>
+      </span>
+      <img class="user-chevron" src="../../assets/icons/icon-chevron-down.svg" alt="" width="14" height="14">
+    </a>
+  </nav>
+</header>
+
+  <main class="admin-layout">
+    <aside class="admin-sidebar">
+      <div class="sidebar-brand">
+        <small>BOX OFFICE</small>
+        <strong>CinePop</strong>
+      </div>
+
+       <nav class="sidebar-menu">
+        <a class="sidebar-link" href="dashboard.html">
+          <span>
+            <img src="../../assets/icons/icon-admin-nav.svg" alt="icon dashboard" width="12" height="12">
+            Dashboard</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-movies.svg" alt="icon movies" width="12" height="12">
+            Movies</span>
+          <span class="sidebar-count">14</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-categories.svg" alt="categories icon" width="12" height="12">
+            Categories</span>
+          <span class="sidebar-count">11</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-studios.svg" alt="icon studios" width="12" height="12">
+            Studios</span>
+          <span class="sidebar-count">2</span>
+        </a>
+        <a class="sidebar-link " href="schedules.html">
+          <span>
+            <img src="../../assets/icons/icon-admin-schedules.svg" alt="schedules icon" width="12" height="12">
+            Schedules</span>
+          <span class="sidebar-count">40</span>
+        </a>
+        <a class="sidebar-link is-active" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-promos.svg" alt="promos icon" width="12" height="12">
+            Promos</span>
+          <span class="sidebar-count">3</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-bookings.svg" alt="booking icon" width="12" height="12">
+            Bookings</span>
+          <span class="sidebar-count">4</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/user-white.svg" alt="users icon" width="12" height="12">
+            Users</span>
+          <span class="sidebar-count">2</span>
+        </a>
+      </nav>
+
+      <p class="sidebar-note">Signed in as admin</p>
+    </aside>
+
+    <section class="admin-main">
+      <div class="admin-header">
+        <div>
+          <h1>Promos</h1>
+          <p>Create discount codes, cap their value, and control when they can be redeemed.</p>
+        </div>
+
+        <a class="admin-btn-brown" href="#">+ Add promo</a>
+      </div>
+
+      <section class="admin-card">
+        <div class="promo-card-head">
+          <h2>All promos</h2>
+          <p>3 codes configured</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="admin-table promo-table">
+            <thead>
+              <tr>
+                <th>PROMO</th>
+                <th>DISCOUNT</th>
+                <th>VALIDITY</th>
+                <th>USAGE</th>
+                <th>ACTIONS</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="promo-code-row">
+                    <strong>FLASH20</strong>
+                    <span class="promo-badge is-paused">Paused</span>
+                  </div>
+                  <small class="promo-desc">20% off any order, no minimum.</small>
+                  <small class="promo-sub">Currently paused</small>
+                </td>
+                <td>
+                  <strong>20% off</strong>
+                  <small>Max Rp 25.000</small>
+                </td>
+                <td>
+                  <strong>Until Thu, 7 Jan 2027</strong>
+                  <small>Already started</small>
+                </td>
+                <td>
+                  <strong>0 used</strong>
+                  <small>No usage limit</small>
+                </td>
+                <td>
+                  <div class="promo-actions">
+                    <div class="promo-actions-row">
+                      <button type="button" class="promo-btn">
+                        <img src="../../assets/icons/edit.svg" alt="edit icon">
+                        Edit</button>
+                      <button type="button" class="promo-btn">
+                        <img src="../../assets/icons/active.svg" alt="active icon">
+                        Activate</button>
+                    </div>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="promo-code-row">
+                    <strong>HEMAT15</strong>
+                    <span class="promo-badge is-active">Active</span>
+                  </div>
+                  <small class="promo-desc">Rp 15.000 off orders over Rp 80.000</small>
+                </td>
+                <td>
+                  <strong>Rp 15.000 off</strong>
+                  <small>Min. Rp 80.000</small>
+                </td>
+                <td>
+                  <strong>Until Thu, 31 Dec 2026</strong>
+                  <small>Starts Thu, 17 Dec 2026</small>
+                </td>
+                <td>
+                  <strong>0 used</strong>
+                  <small>Limit 50</small>
+                </td>
+                <td>
+                  <div class="promo-actions">
+                    <div class="promo-actions-row">
+                      <button type="button" class="promo-btn">
+                        <img src="../../assets/icons/edit.svg" alt="">
+                        Edit</button>
+                      <button type="button" class="promo-btn">
+                        <img src="../../assets/icons/pause.svg" alt="pause icon">
+                        Pause</button>
+                    </div>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete icon">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="promo-code-row">
+                    <strong>POPCORN10</strong>
+                    <span class="promo-badge is-active">Active</span>
+                  </div>
+                  <small class="promo-desc">10% off any booking, up to Rp 20.000</small>
+                </td>
+                <td>
+                  <strong>10% off</strong>
+                  <small>Max Rp 20.000 · Min. Rp 50.000</small>
+                </td>
+                <td>
+                  <strong>Until Sat, 16 Jan 2027</strong>
+                  <small>Starts Thu, 17 Dec 2026</small>
+                </td>
+                <td>
+                  <strong>2 used</strong>
+                  <small>Limit 100</small>
+                </td>
+                <td>
+                  <div class="promo-actions">
+                    <div class="promo-actions-row">
+                      <button type="button" class="promo-btn">
+                        <img src="../../assets/icons/edit.svg" alt="edit icon">
+                        Edit</button>
+                      <button type="button" class="promo-btn">
+                        <img src="../../assets/icons/pause.svg" alt="pause icon">
+                        Pause</button>
+                    </div>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete icon">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer-wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img class="icon-img" src="../../assets/icons/logo-footer.svg" alt="CinePop logo">
+          <strong>CinePop</strong>
+        </div>
+        <p class="footer-desc">Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <p class="footer-title">EXPLORE</p>
+        <ul class="footer-links">
+          <li><a href="../../index.html">Now Showing</a></li>
+          <li><a href="../../index.html#catalog">Browse all movies</a></li>
+          <li><a href="../dashboard/index.html">Admin dashboard</a></li>
+          <li><a href="#">Bookings</a></li>
+          <li><a href="../../pages/profile.html">Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">BOX OFFICE</p>
+        <ul class="footer-links">
+          <li><a href="../dashboard/index.html">Admin panel</a></li>
+          <li><a href="../schedules/index.html">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 CinePop.</div>
+  </footer>
+
+</body>
+</html>

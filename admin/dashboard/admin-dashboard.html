@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinePop - Admin Dashboard</title>
+  <link rel="stylesheet" href="../../styles/base.css">
+  <link rel="stylesheet" href="../../styles/admin.css">
+</head>
+<body>
+
+ <header class="navbar">
+  <a class="brand" href="../../index.html">
+    <img src="../../assets/icons/logo-header.svg" alt="CinePop" width="24" height="24">
+    <span>CinePop</span>
+  </a>
+
+  <nav class="nav-menu" aria-label="Primary navigation">
+    <a class="nav-link" href="../../index.html">
+      <img src="../../assets/icons/icon-now-showing.svg" alt="" width="16" height="16">
+      <span>Now Showing</span>
+    </a>
+
+    <a class="nav-link" href="../../index.html#catalog">
+      <img src="../../assets/icons/icon-search-header.svg" alt="" width="16" height="16">
+      <span>Search movies</span>
+    </a>
+
+    <a class="nav-admin-pill" href="../dashboard/index.html">
+      <img src="../../assets/icons/admin-panel.svg" alt="" width="16" height="16">
+      <span>Admin panel</span>
+    </a>
+
+    <a class="user-pill" href="../../pages/profile.html">
+      <span class="user-avatar">A</span>
+      <span class="user-meta">
+        <strong>Administrator</strong>
+        <small>ADMIN</small>
+      </span>
+      <img class="user-chevron" src="../../assets/icons/icon-chevron-down.svg" alt="" width="14" height="14">
+    </a>
+  </nav>
+</header>
+
+
+  <main class="admin-layout">
+    <aside class="admin-sidebar">
+      <div class="sidebar-brand">
+        <small>BOX OFFICE</small>
+        <strong>CinePop</strong>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a class="sidebar-link is-active" href="dashboard.html">
+          <span>
+            <img src="../../assets/icons/icon-admin-nav.svg" alt="icon dashboard" height="12" width="12">
+            Dashboard</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-movies.svg" alt="icon showing" width="12" height="12">
+            Movies</span>
+          <span class="sidebar-count">14</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-categories.svg" alt="icon category" width="12" height="12">
+            Categories</span>
+          <span class="sidebar-count">11</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-studios.svg" alt="icon studio" height="12" width="12">
+            Studios</span>
+          <span class="sidebar-count">2</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-schedules.svg" alt="icon schedule" width="12" height="12">
+            Schedules</span>
+          <span class="sidebar-count">40</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-promos.svg" alt="icon promo" width="12" height="12">
+            Promos</span>
+          <span class="sidebar-count">3</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-bookings.svg" alt="icon booking" width="12" height="12">
+            Bookings</span>
+          <span class="sidebar-count">4</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/user-white.svg" alt="user icon" width="12" height="12">
+            Users</span>
+          <span class="sidebar-count">2</span>
+        </a>
+      </nav>
+
+      <p class="sidebar-note">
+        <img src="../../assets/icons/icon-signed-in.svg" alt="icon signed in" width="12" height="12">
+        Signed in as admin</p>
+    </aside>
+
+    <section class="admin-main">
+      <div class="admin-header">
+        <div>
+          <h1>Dashboard</h1>
+          <p>Welcome back, Administrator. Here is how CinePop is doing.</p>
+        </div>
+
+        <div class="admin-header-actions">
+          <a class="admin-btn-dark" href="#">
+            <img src="../../assets/icons/icon-admin-movies.svg" alt="movies icon" width="12" height="12">
+            Movies</a>
+          <a class="admin-btn-brown" href="#">
+            <img src="../../assets/icons/icon-stat-showtimes.svg" alt="schedules icon" width="12" height="12">
+            Manage schedules</a>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card">
+          <div class="stat-icon stat-green">$</div>
+          <strong>Rp 362.000</strong>
+          <p>Confirmed revenue</p>
+          <small>4 confirmed bookings</small>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-icon ">
+            <img src="../../assets/icons/ticket-sold.svg" alt="" width="30" height="30">
+          </div>
+          <strong>9</strong>
+          <p>Tickets sold</p>
+          <small>Across 3 movies</small>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-icon stat-warm">
+            <img src="../../assets/icons/date.svg" alt="" width="16" height="16">
+          </div>
+          <strong>38</strong>
+          <p>Upcoming showtimes</p>
+          <small>3 left today</small>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-icon stat-gray">
+            <img src="../../assets/icons/user.svg" alt="" width="16" height="16">
+          </div>
+          <strong>1</strong>
+          <p>Registered customers</p>
+          <small>1 admin</small>
+        </article>
+      </div>
+
+      <div class="admin-middle-grid">
+        <section class="admin-card">
+          <div class="admin-card-head">
+            <div>
+              <h2>Upcoming showtimes</h2>
+              <p>The next screenings on the calendar</p>
+            </div>
+            <a class="view-all-link" href="#">View all →</a>
+          </div>
+
+          <div class="table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>MOVIE</th>
+                  <th>WHEN</th>
+                  <th>OCCUPANCY</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="movie-cell">
+                      <img src="../../assets/images/wildwood.jpg" alt="Wildwood" class="mini-poster">
+                      <div>
+                        <strong>Wildwood</strong>
+                        <small>PG-13 · 2h 12m</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <strong>Today</strong>
+                    <small>16:00 . Studio 1</small>
+                  </td>
+                  <td>
+                    <div class="occupancy-box">
+                      <div class="occupancy-bar"><div class="occupancy-fill" style="width: 0%;"></div></div>
+                      <span>0/96</span>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="movie-cell">
+                      <img src="../../assets/images/recep-ivedik-8.jpg" alt="Recep Ivedik 8" class="mini-poster">
+                      <div>
+                        <strong>Recep Ivedik 8 - Part 1: On Tab</strong>
+                        <small>R · 1h 55m</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <strong>Today</strong>
+                    <small>19:30 · Studio 2</small>
+                  </td>
+                  <td>
+                    <div class="occupancy-box">
+                      <div class="occupancy-bar"><div class="occupancy-fill" style="width: 0%;"></div></div>
+                      <span>0/96</span>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="movie-cell">
+                      <img src="../../assets/images/steps.jpg" alt="Steps" class="mini-poster">
+                      <div>
+                        <strong>Steps</strong>
+                        <small>PG · 1h 47m</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <strong>Today</strong>
+                    <small>21:00 · Studio 1</small>
+                  </td>
+                  <td>
+                    <div class="occupancy-box">
+                      <div class="occupancy-bar"><div class="occupancy-fill" style="width: 0%;"></div></div>
+                      <span>0/96</span>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="movie-cell">
+                      <img src="../../assets/images/bad-day.jpg" alt="Bad Day" class="mini-poster">
+                      <div>
+                        <strong>Bad Day</strong>
+                        <small>PG-13 · 1h 40m</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <strong>Tomorrow</strong>
+                    <small>11:00 · Studio 1</small>
+                  </td>
+                  <td>
+                    <div class="occupancy-box">
+                      <div class="occupancy-bar"><div class="occupancy-fill" style="width: 0%;"></div></div>
+                      <span>0/96</span>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="admin-card">
+          <div class="admin-card-head">
+            <div>
+              <h2>Top movies</h2>
+              <p>Best sellers by tickets sold</p>
+            </div>
+          </div>
+
+          <div class="top-movies-list">
+            <div class="top-movie-item">
+              <span class="rank-badge">1</span>
+              <img src="../../assets/images/avengers-doomsday.jpg" alt="Avengers: Doomsday" class="mini-poster">
+              <div class="top-movie-info">
+                <strong>Avengers: Doomsday</strong>
+                <small>4 tickets sold</small>
+              </div>
+              <strong class="top-movie-price">Rp 152.000</strong>
+            </div>
+
+            <div class="top-movie-item">
+              <span class="rank-badge">2</span>
+              <img src="../../assets/images/dune-part-three.jpg" alt="Dune: Part Three" class="mini-poster">
+              <div class="top-movie-info">
+                <strong>Dune: Part Three</strong>
+                <small>3 tickets sold</small>
+              </div>
+              <strong class="top-movie-price">Rp 120.000</strong>
+            </div>
+
+            <div class="top-movie-item">
+              <span class="rank-badge">3</span>
+              <img src="../../assets/images/project-hail-mary.jpg" alt="Project Hail Mary" class="mini-poster">
+              <div class="top-movie-info">
+                <strong>Project Hail Mary</strong>
+                <small>2 tickets sold</small>
+              </div>
+              <strong class="top-movie-price">Rp 90.000</strong>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="admin-card">
+        <div class="admin-card-head">
+          <div>
+            <h2>Recent bookings</h2>
+            <p>Latest ticket purchases across all customers</p>
+          </div>
+          <a class="view-all-link" href="#">View all →</a>
+        </div>
+
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>CODE</th>
+                <th>CUSTOMER</th>
+                <th>MOVIE</th>
+                <th>SEATS</th>
+                <th>TOTAL</th>
+                <th>STATUS</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>CP-DNKMN9</strong></td>
+                <td>
+                  <strong>Bruce</strong>
+                  <small>bruce@cinepop.net</small>
+                </td>
+                <td>Avengers: Doomsday</td>
+                <td>
+                  <strong>2 seats</strong>
+                  <small>D4, D5</small>
+                </td>
+                <td><strong>Rp 72.000</strong></td>
+                <td><span class="status-confirmed">
+                  <img src="../../assets/icons/ceklis-lingkaran.svg" alt="confirmed icon" width="10" height="10">
+                  Confirmed</span></td>
+              </tr>
+
+              <tr>
+                <td><strong>CP-KDZPUK</strong></td>
+                <td>
+                  <strong>Bruce</strong>
+                  <small>bruce@cinepop.net</small>
+                </td>
+                <td>Avengers: Doomsday</td>
+                <td>
+                  <strong>2 seats</strong>
+                  <small>A5, A6</small>
+                </td>
+                <td><strong>Rp 80.000</strong></td>
+                <td><span class="status-confirmed">
+                  <img src="../../assets/icons/ceklis-lingkaran.svg" alt="confirmed icon" width="10" height="10">
+                  Confirmed</span></td>
+              </tr>
+
+              <tr>
+                <td><strong>CP-69V36P</strong></td>
+                <td>
+                  <strong>Bruce</strong>
+                  <small>bruce@cinepop.net</small>
+                </td>
+                <td>Dune: Part Three</td>
+                <td>
+                  <strong>3 seats</strong>
+                  <small>B4, B5, C4</small>
+                </td>
+                <td><strong>Rp 120.000</strong></td>
+                <td><span class="status-confirmed">
+                  <img src="../../assets/icons/ceklis-lingkaran.svg" alt="confirmed icon" width="10" height="10">
+                  Confirmed</span></td>
+              </tr>
+
+              <tr>
+                <td><strong>CP-86EWNG</strong></td>
+                <td>
+                  <strong>Bruce</strong>
+                  <small>bruce@cinepop.net</small>
+                </td>
+                <td>Project Hail Mary</td>
+                <td>
+                  <strong>2 seats</strong>
+                  <small>E7, E8</small>
+                </td>
+                <td><strong>Rp 90.000</strong></td>
+                <td><span class="status-confirmed">
+                  <img src="../../assets/icons/ceklis-lingkaran.svg" alt="confirmed icon" width="10" height="10">
+                  Confirmed</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer-wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img class="icon-img" src="../../assets/icons/logo-footer.svg" alt="CinePop logo">
+          <strong>CinePop</strong>
+        </div>
+        <p class="footer-desc">Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <p class="footer-title">EXPLORE</p>
+        <ul class="footer-links">
+          <li><a href="../index.html">Now Showing</a></li>
+          <li><a href="../index.html#catalog">Browse all movies</a></li>
+          <li><a href="dashboard.html">Admin dashboard</a></li>
+          <li><a href="#">Bookings</a></li>
+          <li><a href="../pages/profile.html">Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">BOX OFFICE</p>
+        <ul class="footer-links">
+          <li><a href="dashboard.html">Admin panel</a></li>
+          <li><a href="#">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 CinePop.</div>
+  </footer>
+</body>
+</html>
