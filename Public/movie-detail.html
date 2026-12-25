@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinePop - Jumbo</title>
+  <link rel="stylesheet" href="../styles/base.css">
+  <link rel="stylesheet" href="../styles/admin.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a class="brand" href="../index.html">
+      <img src="../assets/icons/logo-header.svg" alt="CinePop" width="24" height="24">
+      <span>CinePop</span>
+    </a>
+
+    <nav class="nav-menu">
+      <a href="../index.html">
+        <img src="../assets/icons/icon-now-showing.svg" alt="" width="14" height="14">
+        Now Showing
+      </a>
+      <a href="../index.html#catalog">
+        <img src="../assets/icons/icon-search-header.svg" alt="" width="14" height="14">
+        Search movies
+      </a>
+      <a class="btn-pill" href="dashboard.html">
+        <img src="../assets/icons/admin-panel.svg" alt="" width="14" height="14">
+        Admin panel
+      </a>
+      <a class="user-pill" href="../pages/profile.html">
+        <span class="user-avatar">A</span>
+        <span class="user-meta">
+          <strong>Administrator</strong>
+          <small>ADMIN</small>
+        </span>
+        <img src="../assets/icons/icon-chevron-down.svg" alt="" width="14" height="14">
+      </a>
+    </nav>
+  </header>
+
+
+  <main class="movie-detail-wrap">
+    <section class="movie-hero-card">
+      <div class="movie-hero-poster">
+        <img src="../assets/images/jumbo.jpg" alt="Jumbo">
+        <span class="poster-rating-tag">PG</span>
+      </div>
+
+      <div class="movie-hero-info">
+        <a href="../index.html" class="back-link">← Now Showing</a>
+        <div class="movie-hero-cat">
+          <img src="../assets/icons/star-black.svg" alt="animation" width="12" height="12">
+          Animation</div>
+        <h1>Jumbo</h1>
+
+        <div class="movie-meta-pills">
+          <span>
+            <img src="../assets/icons/animation.svg" alt="animation" width="12" height="12">
+            Rated PG</span>
+          <span>
+            <img src="../assets/icons/clock-black.svg" alt="date" width="12" height="12">
+            1h 40m</span>
+          <span>
+            <img src="../assets/icons/date.svg" alt="showtime" width="12" height="12">
+            0 upcoming showtimes</span>
+        </div>
+
+        <p class="movie-synopsis">
+          Don, a chubby boy bullied as "Jumbo", encounters Meri, a spirit seeking help to reunite with her troubled family's spirits. Their journey unfolds.
+        </p>
+
+        <a href="../index.html#catalog" class="admin-btn-brown">
+          <img src="../assets/icons/now-showing-black.svg" alt="browse movies" width="12" height="12">
+          Browse movies</a>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Showtimes</h2>
+      <p class="detail-sub">Upcoming screenings for this film.</p>
+
+      <div class="empty-showtimes-card">
+        <div class="empty-icon-circle">
+          <img src="../assets/icons/date.svg" alt="" width="18" height="18">
+        </div>
+        <h3>No upcoming showtimes</h3>
+        <p>This movie has no scheduled screenings right now. Check back soon or explore another film.</p>
+        <a href="../index.html#catalog" class="admin-btn-brown">
+          <img src="../assets/icons/now-showing-black.svg" alt="browse" width="12" height="12">
+          Browse movies</a>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>More on the marquee</h2>
+      <p class="detail-sub">Other films playing at the palace.</p>
+
+      <div class="marquee-grid">
+        <a href="#" class="marquee-card">
+          <img src="../assets/images/knightfall.svg" alt="Batman: Knightfall Part 2: Knightquest">
+          <div>
+            <strong>Batman: Knightfall Part 2: Knightquest</strong>
+            <small>1h 53m · R · From Rp 55.000</small>
+            <span>View film →</span>
+          </div>
+        </a>
+
+        <a href="#" class="marquee-card">
+          <img src="../assets/images/hexed.jpg" alt="Hexed">
+          <div>
+            <strong>Hexed</strong>
+            <small>1h 45m · PG · From Rp 55.000</small>
+            <span>View film →</span>
+          </div>
+        </a>
+
+        <a href="#" class="marquee-card">
+          <img src="../assets/images/steps.jpg" alt="Steps">
+          <div>
+            <strong>Steps</strong>
+            <small>1h 47m · PG · From Rp 55.000</small>
+            <span>View film →</span>
+          </div>
+        </a>
+
+        <a href="#" class="marquee-card">
+          <img src="../assets/images/wildwood.jpg" alt="Wildwood">
+          <div>
+            <strong>Wildwood</strong>
+            <small>2h 12m · PG-13 · From Rp 55.000</small>
+            <span>View film →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img class="icon-img" src="../assets/icons/logo-footer.svg" alt="CinePop logo">
+          <strong>CinePop</strong>
+        </div>
+        <p class="footer-desc">Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <p class="footer-title">EXPLORE</p>
+        <ul class="footer-links">
+          <li><a href="../index.html">Now Showing</a></li>
+          <li><a href="../index.html#catalog">Browse all movies</a></li>
+          <li><a href="../admin/dashboard/index.html">Admin dashboard</a></li>
+          <li><a href="../admin/bookings/index.html">Bookings</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">BOX OFFICE</p>
+        <ul class="footer-links">
+          <li><a href="../admin/dashboard/index.html">Admin panel</a></li>
+          <li><a href="../admin/schedules/index.html">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 CinePop.</div>
+  </footer>
+
+</body>
+</html>
