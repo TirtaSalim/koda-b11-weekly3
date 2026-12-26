@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinePop - Admin Categories</title>
+  <link rel="stylesheet" href="../../styles/base.css">
+  <link rel="stylesheet" href="../../styles/admin.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="brand" href="../../index.html">
+      <img src="../../assets/icons/logo-header.svg" alt="CinePop" width="24" height="24">
+      <span>CinePop</span>
+    </a>
+
+    <nav class="nav-menu">
+      <a href="../../index.html">
+        <img src="../../assets/icons/icon-now-showing.svg" alt="" width="14" height="14">
+        Now Showing
+      </a>
+      <a href="../../index.html#catalog">
+        <img src="../../assets/icons/icon-search-header.svg" alt="" width="14" height="14">
+        Search movies
+      </a>
+      <a class="btn-pill" href="../dashboard/index.html">
+        <img src="../../assets/icons/admin-panel.svg" alt="" width="14" height="14">
+        Admin panel
+      </a>
+      <a class="user-pill" href="../../pages/profile.html">
+        <span class="user-avatar">A</span>
+        <span class="user-meta">
+          <strong>Administrator</strong>
+          <small>ADMIN</small>
+        </span>
+        <img src="../../assets/icons/icon-chevron-down.svg" alt="" width="14" height="14">
+      </a>
+    </nav>
+  </header>
+
+  <main class="admin-layout">
+    <aside class="admin-sidebar">
+      <div class="sidebar-brand">
+        <small>BOX OFFICE</small>
+        <strong>CinePop</strong>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a class="sidebar-link " href="dashboard.html">
+          <span>
+            <img src="../../assets/icons/icon-admin-nav.svg" alt="icon dashboard" height="12" width="12">
+            Dashboard</span>
+        </a>
+        <a class="sidebar-link " href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-movies.svg" alt="icon showing" width="12" height="12">
+            Movies</span>
+          <span class="sidebar-count">14</span>
+        </a>
+        <a class="sidebar-link is-active" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-categories.svg" alt="icon category" width="12" height="12">
+            Categories</span>
+          <span class="sidebar-count">11</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-studios.svg" alt="icon studio" height="12" width="12">
+            Studios</span>
+          <span class="sidebar-count">2</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-schedules.svg" alt="icon schedule" width="12" height="12">
+            Schedules</span>
+          <span class="sidebar-count">40</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-promos.svg" alt="icon promo" width="12" height="12">
+            Promos</span>
+          <span class="sidebar-count">3</span>
+        </a>
+        <a class="sidebar-link " href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-bookings.svg" alt="icon booking" width="12" height="12">
+            Bookings</span>
+          <span class="sidebar-count">4</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/user-white.svg" alt="user icon" width="12" height="12">
+            Users</span>
+          <span class="sidebar-count">2</span>
+        </a>
+      </nav>
+
+      <p class="sidebar-note">Signed in as admin</p>
+    </aside>
+
+    <section class="admin-main">
+      <div class="admin-header">
+        <div>
+          <h1>Categories</h1>
+          <p>Genres and collections customers can filter by on the home page.</p>
+        </div>
+
+        <a class="admin-btn-brown" href="#">+ Add category</a>
+      </div>
+
+      <section class="admin-card">
+        <div class="promo-card-head">
+          <h2>All categories</h2>
+          <p>10 categories</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="admin-table categories-table">
+            <thead>
+              <tr>
+                <th>CATEGORY</th>
+                <th>USED BY</th>
+                <th>ACTIONS</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="tag-pill is-brown">
+                  <img src="../../assets/icons/petir-action.svg" alt="action">
+                  Action</span></td>
+                <td><span class="category-used-pill">21 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-blue">
+                  <img src="../../assets/icons/adventure-black.svg" alt="adventure" width="10" height="10">
+                  Adventure</span></td>
+                <td><span class="category-used-pill">24 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-pink">
+                  <img src="../../assets/icons/animation.svg" alt="animation">
+                  Animation</span></td>
+                <td><span class="category-used-pill">5 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-gray">
+                  <img src="../../assets/icons/comedy.svg" alt="comedy">
+                  Comedy</span></td>
+                <td><span class="category-used-pill">11 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-green">
+                  <img src="../../assets/icons/crime.svg" alt="crime">
+                  Crime</span></td>
+                <td><span class="category-used-pill">9 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-gray">
+                  <img src="../../assets/icons/drama.svg" alt="drama">
+                  Drama</span></td>
+                <td><span class="category-used-pill">19 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-green">
+                  <img src="../../assets/icons/horor.svg" alt="horror">
+                  Horror</span></td>
+                <td><span class="category-used-pill">8 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-brown">
+                  <img src="../../assets/icons/romance.svg" alt="romance">
+                  Romance</span></td>
+                <td><span class="category-used-pill">2 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-blue">
+                  <img src="../../assets/icons/sci.svg" alt="sci-fi">
+                  Sci-Fi</span></td>
+                <td><span class="category-used-pill">18 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-gray">
+                  <img src="../../assets/icons/thiler.svg" alt="thriller">
+                  Thriller</span></td>
+                <td><span class="category-used-pill">13 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer-wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img class="icon-img" src="../../assets/icons/logo-footer.svg" alt="CinePop logo">
+          <strong>CinePop</strong>
+        </div>
+        <p class="footer-desc">Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <p class="footer-title">EXPLORE</p>
+        <ul class="footer-links">
+          <li><a href="../../index.html">Now Showing</a></li>
+          <li><a href="../../index.html#catalog">Browse all movies</a></li>
+          <li><a href="../dashboard/index.html">Admin dashboard</a></li>
+          <li><a href="../bookings/index.html">Bookings</a></li>
+          <li><a href="../../pages/profile.html">Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">BOX OFFICE</p>
+        <ul class="footer-links">
+          <li><a href="../dashboard/index.html">Admin panel</a></li>
+          <li><a href="../schedules/index.html">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 CinePop.</div>
+  </footer>
+    <div class="admin-modal-backdrop" aria-label="Add category modal">
+    <section class="admin-modal category-modal">
+      <div class="admin-modal-head">
+        <div class="admin-modal-title">
+          <img src="../../assets/icons/payment-besar.svg" alt="" width="16" height="16">
+          <h2>Add category</h2>
+        </div>
+        <button type="button" class="admin-modal-close" aria-label="Close modal">×</button>
+      </div>
+
+      <form class="admin-modal-form">
+        <div class="modal-field">
+          <label for="categoryName">Name</label>
+          <input id="categoryName" type="text" placeholder="e.g. Documentary" class="category-name-focus">
+        </div>
+
+        <div class="modal-field">
+          <label>Preview</label>
+          <div class="category-preview-box">
+            <span class="category-preview-pill">
+              <img src="../../assets/icons/tag.svg" alt="" width="12" height="12">
+              Category name
+            </span>
+            <small>How this category looks on movie cards and filters.</small>
+          </div>
+        </div>
+
+        <div class="modal-field">
+          <label>Icon</label>
+          <div class="category-icon-grid">
+            <button type="button" class="cat-icon-btn is-active" aria-label="film">
+              <img src="../../assets/icons/now-showing-black.svg" alt="showing" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="zap">
+              <img src="../../assets/icons/petir-black.svg" alt="action" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="smile">
+              <img src="../../assets/icons/comedy.svg" alt="comedy" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="heart">
+              <img src="../../assets/icons/romance.svg" alt="romance" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="disc">
+              <img src="../../assets/icons/adventure-black.svg" alt="adventure" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="moon">
+              <img src="../../assets/icons/moon.svg" alt="moon" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="star">
+              <img src="../../assets/icons/star-black.svg" alt="star" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="eye">
+              <img src="../../assets/icons/icon-eye.svg" alt="show" width="14" height="14">
+            </button>
+
+            <button type="button" class="cat-icon-btn" aria-label="map">
+              <img src="../../assets/icons/map.svg" alt="map" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="home">
+              <img src="../../assets/icons/house.svg" alt="home" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="cloud">
+              <img src="../../assets/icons/cloud.svg" alt="cloud" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="music">
+              <img src="../../assets/icons/music.svg" alt="music" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="book">
+              <img src="../../assets/icons/book.svg" alt="books" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="search">
+              <img src="../../assets/icons/search.svg" alt="search" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="award">
+              <img src="../../assets/icons/piagam.svg" alt="award" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="feather">
+              <img src="../../assets/icons/bulu.svg" alt="feather" width="14" height="14">
+            </button>
+
+            <button type="button" class="cat-icon-btn" aria-label="sun">
+              <img src="../../assets/icons/sci.svg" alt="" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="camera">
+              <img src="../../assets/icons/camera.svg" alt="camera" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="clock">
+              <img src="../../assets/icons/clock-black.svg" alt="time" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="headset">
+              <img src="../../assets/icons/headset.svg" alt="headset" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="pulse">
+              <img src="../../assets/icons/pulse.svg" alt="pulse" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="anchor">
+              <img src="../../assets/icons/anchor.svg" alt="anchor" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="flame">
+              <img src="../../assets/icons/sun.svg" alt="sun" width="14" height="14">
+            </button>
+            <button type="button" class="cat-icon-btn" aria-label="cpu">
+              <img src="../../assets/icons/cpu.svg" alt="cpu" width="14" height="14">
+            </button>
+          </div>
+        </div>
+
+        <div class="modal-field">
+          <label>Color</label>
+          <div class="category-color-grid">
+            <button type="button" class="cat-color-swatch is-active c1" aria-label="Sand"></button>
+            <button type="button" class="cat-color-swatch c2" aria-label="Cream"></button>
+            <button type="button" class="cat-color-swatch c3" aria-label="Sage"></button>
+            <button type="button" class="cat-color-swatch c4" aria-label="Stone"></button>
+            <button type="button" class="cat-color-swatch c5" aria-label="Slate"></button>
+            <button type="button" class="cat-color-swatch c6" aria-label="Rose"></button>
+            <button type="button" class="cat-color-swatch c7" aria-label="Mist"></button>
+            <button type="button" class="cat-color-swatch c8" aria-label="Caramel"></button>
+            <button type="button" class="cat-color-swatch c9" aria-label="Taupe"></button>
+            <button type="button" class="cat-color-swatch c10" aria-label="Parchment"></button>
+          </div>
+        </div>
+
+        <div class="admin-modal-footer">
+          <button type="button" class="modal-btn-cancel">Cancel</button>
+          <button type="submit" class="modal-btn-create">
+            <img src="../../assets/icons/create.svg" alt="" width="13" height="13">
+            Add category
+          </button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+
+</body>
+</html>

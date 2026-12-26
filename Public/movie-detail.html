@@ -3,132 +3,168 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CinePop - Jumbo</title>
+  <title>Avengers: Doomsday - CinePop</title>
   <link rel="stylesheet" href="../styles/base.css">
-  <link rel="stylesheet" href="../styles/admin.css">
+  <link rel="stylesheet" href="../styles/detail.css">
 </head>
 <body>
-
 <header class="navbar">
-    <a class="brand" href="../index.html">
-      <img src="../assets/icons/logo-header.svg" alt="CinePop" width="24" height="24">
+    <a class="brand" href="../home-page.html">
+      <img class="icon-img" src="../assets/icons/logo-header.svg" alt="CinePop logo">
       <span>CinePop</span>
     </a>
-
     <nav class="nav-menu">
-      <a href="../index.html">
-        <img src="../assets/icons/icon-now-showing.svg" alt="" width="14" height="14">
-        Now Showing
-      </a>
-      <a href="../index.html#catalog">
-        <img src="../assets/icons/icon-search-header.svg" alt="" width="14" height="14">
-        Search movies
-      </a>
-      <a class="btn-pill" href="dashboard.html">
-        <img src="../assets/icons/admin-panel.svg" alt="" width="14" height="14">
-        Admin panel
-      </a>
-      <a class="user-pill" href="../pages/profile.html">
-        <span class="user-avatar">A</span>
-        <span class="user-meta">
-          <strong>Administrator</strong>
-          <small>ADMIN</small>
-        </span>
-        <img src="../assets/icons/icon-chevron-down.svg" alt="" width="14" height="14">
-      </a>
-    </nav>
+  <a class="btn-pill" href="home-page.html">
+    <img src="../assets/icons/icon-now-showing.svg" alt="" width="14" height="14">
+    Now Showing
+  </a>
+  <a href="home-page.html#search">
+    <img src="../assets/icons/icon-search-header.svg" alt="" width="14" height="14">
+    Search movies
+  </a>
+  <a href="../auth/login.html">
+    <img src="../assets/icons/icon-login-header.svg" alt="" width="14" height="14">
+    Log in
+  </a>
+  <a class="btn-signup" href="../auth/register.html">
+    <img src="../assets/icons/icon-search.svg" alt="" width="14" height="14">
+    Sign up
+  </a>
+</nav>
+
   </header>
 
-
-  <main class="movie-detail-wrap">
-    <section class="movie-hero-card">
-      <div class="movie-hero-poster">
-        <img src="../assets/images/jumbo.jpg" alt="Jumbo">
-        <span class="poster-rating-tag">PG</span>
+  <main class="page-wrap">
+    <section class="detail-card">
+      <div class="poster-wrap">
+        <span class="rating-badge">PG-13</span>
+        <img src="../assets/images/avengers-doomsday.jpg" alt="Avengers: Doomsday">
       </div>
-
-      <div class="movie-hero-info">
-        <a href="../index.html" class="back-link">← Now Showing</a>
-        <div class="movie-hero-cat">
-          <img src="../assets/icons/star-black.svg" alt="animation" width="12" height="12">
-          Animation</div>
-        <h1>Jumbo</h1>
-
-        <div class="movie-meta-pills">
-          <span>
-            <img src="../assets/icons/animation.svg" alt="animation" width="12" height="12">
-            Rated PG</span>
-          <span>
-            <img src="../assets/icons/clock-black.svg" alt="date" width="12" height="12">
-            1h 40m</span>
-          <span>
-            <img src="../assets/icons/date.svg" alt="showtime" width="12" height="12">
-            0 upcoming showtimes</span>
+      <div class="detail-info">
+        <a class="back-btn" href="home-page.html">← Now Showing</a>
+        <div class="chips">
+         <span>
+    <img src="../assets/icons/icon-tag.svg" alt="" width="12" height="12">
+    Sci-Fi
+  </span>
+  <span>
+    <img src="../assets/icons/petir-action.svg" alt="" width="12" height="12">
+    Action
+  </span>
+  <span>
+    <img src="../assets/icons/kompas-adventur.svg" alt="" width="12" height="12">
+    Adventure
+  </span>
         </div>
-
-        <p class="movie-synopsis">
-          Don, a chubby boy bullied as "Jumbo", encounters Meri, a spirit seeking help to reunite with her troubled family's spirits. Their journey unfolds.
+        <h1>Avengers: Doomsday</h1>
+        <div class="info-pills">
+          <span>
+            <img src="../assets/icons/icon-star.svg" alt=" stars icon" width="12" height="12">
+            Rated PG-13</span>
+          <span>
+            <img src="../assets/icons/icon-clock.svg" alt=" clock icon" width="12" height="12">
+            2h 55m</span>
+          <span>
+            <img src="../assets/icons/icon-admin-schedules.svg" alt=" showtime icon" width="12" height="12">
+            3 upcoming showtimes</span>
+          <span>
+            <img src="../assets/icons/payment.svg" alt="payment icon" width="12" height="12">
+            From Rp 60.000</span>
+        </div>
+        <p class="sinopsis">
+          Beloved heroes from three distinct universes collide on a perilous course and face an existential threat unlike anything they have ever encountered.
         </p>
+        <a class="btn-brown" href="#showtimes">
+  <img src="../assets/icons/icon-stat-showtimes.svg" alt="" width="15" height="15">
+  Pick a showtime
+</a>
+<a class="btn-gelap" href="home-page.html">
+  <img src="../assets/icons/icon-arrow-left.svg" alt="" width="15" height="15">
+  All movies
+</a>
 
-        <a href="../index.html#catalog" class="admin-btn-brown">
-          <img src="../assets/icons/now-showing-black.svg" alt="browse movies" width="12" height="12">
-          Browse movies</a>
+
       </div>
     </section>
 
-    <section class="detail-section">
+    <section id="showtimes" class="blok">
       <h2>Showtimes</h2>
-      <p class="detail-sub">Upcoming screenings for this film.</p>
+      <p class="blok-sub">Pick a date, then choose a showtime.</p>
 
-      <div class="empty-showtimes-card">
-        <div class="empty-icon-circle">
-          <img src="../assets/icons/date.svg" alt="" width="18" height="18">
+      <div class="jadwal-box">
+        <div class="hari-list">
+          <span class="aktif">Tuesday · 22 Dec</span>
+          <span>Wednesday · 23 Dec</span>
+          <span>Thursday · 24 Dec</span>
         </div>
-        <h3>No upcoming showtimes</h3>
-        <p>This movie has no scheduled screenings right now. Check back soon or explore another film.</p>
-        <a href="../index.html#catalog" class="admin-btn-brown">
-          <img src="../assets/icons/now-showing-black.svg" alt="browse" width="12" height="12">
-          Browse movies</a>
+
+        <div class="jam-grid">
+          <div class="jam-card">
+            <strong>12:30</strong>
+            <p>Studio 2 · Main Hall</p>
+            <div class="jam-bawah">
+              <span>Rp 60.000</span>
+              <span>Seats left</span>
+            </div>
+          </div>
+          <div class="jam-card">
+            <strong>16:15</strong>
+            <p>Studio 1 · IMAX</p>
+            <div class="jam-bawah">
+              <span>Rp 85.000</span>
+              <span>Available</span>
+            </div>
+          </div>
+          <div class="jam-card">
+            <strong>20:00</strong>
+            <p>Studio 2 · Main Hall</p>
+            <div class="jam-bawah">
+              <span>Rp 65.000</span>
+              <span>Few left</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="catatan-jadwal">
+          Pick a showtime and you will be asked to log in before selecting seats.
+        </p>
       </div>
     </section>
 
-    <section class="detail-section">
+    <section class="blok">
       <h2>More on the marquee</h2>
-      <p class="detail-sub">Other films playing at the palace.</p>
+      <p class="blok-sub">Other films playing at this palace.</p>
 
       <div class="marquee-grid">
-        <a href="#" class="marquee-card">
-          <img src="../assets/images/knightfall.svg" alt="Batman: Knightfall Part 2: Knightquest">
+        <a class="marquee-card" href="detail-empty.html">
+          <img src="../assets/images/spider-man-brand-new-day.jpg" alt="Spider-Man: Brand New Day">
           <div>
-            <strong>Batman: Knightfall Part 2: Knightquest</strong>
-            <small>1h 53m · R · From Rp 55.000</small>
+            <strong>Spider-Man: Brand New Day</strong>
+            <small>2h 20m · PG-13 · No showtimes</small>
             <span>View film →</span>
           </div>
         </a>
-
-        <a href="#" class="marquee-card">
-          <img src="../assets/images/hexed.jpg" alt="Hexed">
+        <a class="marquee-card" href="home-page.html">
+          <img src="../assets/images/avengers-infinity-war.jpg" alt="Avengers: Infinity War">
           <div>
-            <strong>Hexed</strong>
-            <small>1h 45m · PG · From Rp 55.000</small>
+            <strong>Avengers: Infinity War</strong>
+            <small>2h 29m · PG-13 · From Rp 55.000</small>
             <span>View film →</span>
           </div>
         </a>
-
-        <a href="#" class="marquee-card">
-          <img src="../assets/images/steps.jpg" alt="Steps">
+        <a class="marquee-card" href="home-page.html">
+          <img src="../assets/images/the-avengers.jpg" alt="The Avengers">
           <div>
-            <strong>Steps</strong>
-            <small>1h 47m · PG · From Rp 55.000</small>
+            <strong>The Avengers</strong>
+            <small>2h 23m · PG-13 · From Rp 50.000</small>
             <span>View film →</span>
           </div>
         </a>
-
-        <a href="#" class="marquee-card">
-          <img src="../assets/images/wildwood.jpg" alt="Wildwood">
+        <a class="marquee-card" href="home-page.html">
+          <img src="../assets/images/fantastic-4-first-steps.jpg" alt="The Fantastic 4: First Steps">
           <div>
-            <strong>Wildwood</strong>
-            <small>2h 12m · PG-13 · From Rp 55.000</small>
+            <strong>The Fantastic 4: First Steps</strong>
+            <small>1h 55m · PG-13 · From Rp 60.000</small>
             <span>View film →</span>
           </div>
         </a>
@@ -140,7 +176,7 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <img class="icon-img" src="../assets/icons/logo-footer.svg" alt="CinePop logo">
+          <img class="icon-img" src="../assets/icons/logo-header.svg" alt="CinePop logo">
           <strong>CinePop</strong>
         </div>
         <p class="footer-desc">Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
@@ -148,23 +184,21 @@
       <div>
         <p class="footer-title">EXPLORE</p>
         <ul class="footer-links">
-          <li><a href="../index.html">Now Showing</a></li>
-          <li><a href="../index.html#catalog">Browse all movies</a></li>
-          <li><a href="../admin/dashboard/index.html">Admin dashboard</a></li>
-          <li><a href="../admin/bookings/index.html">Bookings</a></li>
-          <li><a href="profile.html">Profile</a></li>
+          <li><a href="home-page.html">Now Showing</a></li>
+          <li><a href="home-page.html#all">Browse all movies</a></li>
+          <li><a href="../auth/login.html">Log in</a></li>
+          <li><a href="../auth/register.html">Sign up</a></li>
         </ul>
       </div>
       <div>
         <p class="footer-title">BOX OFFICE</p>
         <ul class="footer-links">
-          <li><a href="../admin/dashboard/index.html">Admin panel</a></li>
-          <li><a href="../admin/schedules/index.html">Schedules</a></li>
+          <li><a href="#">Admin panel</a></li>
+          <li><a href="#">Schedules</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-copy">© 2026 CinePop.</div>
   </footer>
-
 </body>
 </html>

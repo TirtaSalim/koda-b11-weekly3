@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinePop - Admin Categories</title>
+  <link rel="stylesheet" href="../../styles/base.css">
+  <link rel="stylesheet" href="../../styles/admin.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="brand" href="../../index.html">
+      <img src="../../assets/icons/logo-header.svg" alt="CinePop" width="24" height="24">
+      <span>CinePop</span>
+    </a>
+
+    <nav class="nav-menu">
+      <a href="../../index.html">
+        <img src="../../assets/icons/icon-now-showing.svg" alt="" width="14" height="14">
+        Now Showing
+      </a>
+      <a href="../../index.html#catalog">
+        <img src="../../assets/icons/icon-search-header.svg" alt="" width="14" height="14">
+        Search movies
+      </a>
+      <a class="btn-pill" href="../dashboard/index.html">
+        <img src="../../assets/icons/admin-panel.svg" alt="" width="14" height="14">
+        Admin panel
+      </a>
+      <a class="user-pill" href="../../pages/profile.html">
+        <span class="user-avatar">A</span>
+        <span class="user-meta">
+          <strong>Administrator</strong>
+          <small>ADMIN</small>
+        </span>
+        <img src="../../assets/icons/icon-chevron-down.svg" alt="" width="14" height="14">
+      </a>
+    </nav>
+  </header>
+
+  <main class="admin-layout">
+    <aside class="admin-sidebar">
+      <div class="sidebar-brand">
+        <small>BOX OFFICE</small>
+        <strong>CinePop</strong>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a class="sidebar-link " href="dashboard.html">
+          <span>
+            <img src="../../assets/icons/icon-admin-nav.svg" alt="icon dashboard" height="12" width="12">
+            Dashboard</span>
+        </a>
+        <a class="sidebar-link " href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-movies.svg" alt="icon showing" width="12" height="12">
+            Movies</span>
+          <span class="sidebar-count">14</span>
+        </a>
+        <a class="sidebar-link is-active" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-categories.svg" alt="icon category" width="12" height="12">
+            Categories</span>
+          <span class="sidebar-count">11</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-studios.svg" alt="icon studio" height="12" width="12">
+            Studios</span>
+          <span class="sidebar-count">2</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-schedules.svg" alt="icon schedule" width="12" height="12">
+            Schedules</span>
+          <span class="sidebar-count">40</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-promos.svg" alt="icon promo" width="12" height="12">
+            Promos</span>
+          <span class="sidebar-count">3</span>
+        </a>
+        <a class="sidebar-link " href="#">
+          <span>
+            <img src="../../assets/icons/icon-admin-bookings.svg" alt="icon booking" width="12" height="12">
+            Bookings</span>
+          <span class="sidebar-count">4</span>
+        </a>
+        <a class="sidebar-link" href="#">
+          <span>
+            <img src="../../assets/icons/user-white.svg" alt="user icon" width="12" height="12">
+            Users</span>
+          <span class="sidebar-count">2</span>
+        </a>
+      </nav>
+
+      <p class="sidebar-note">Signed in as admin</p>
+    </aside>
+
+    <section class="admin-main">
+      <div class="admin-header">
+        <div>
+          <h1>Categories</h1>
+          <p>Genres and collections customers can filter by on the home page.</p>
+        </div>
+
+        <a class="admin-btn-brown" href="#">+ Add category</a>
+      </div>
+
+      <section class="admin-card">
+        <div class="promo-card-head">
+          <h2>All categories</h2>
+          <p>10 categories</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="admin-table categories-table">
+            <thead>
+              <tr>
+                <th>CATEGORY</th>
+                <th>USED BY</th>
+                <th>ACTIONS</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="tag-pill is-brown">
+                  <img src="../../assets/icons/petir-action.svg" alt="action">
+                  Action</span></td>
+                <td><span class="category-used-pill">21 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                    <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-blue">
+                  <img src="../../assets/icons/adventure-black.svg" alt="adventure" width="10" height="10">
+                  Adventure</span></td>
+                <td><span class="category-used-pill">24 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-pink">
+                  <img src="../../assets/icons/animation.svg" alt="animation">
+                  Animation</span></td>
+                <td><span class="category-used-pill">5 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-gray">
+                  <img src="../../assets/icons/comedy.svg" alt="comedy">
+                  Comedy</span></td>
+                <td><span class="category-used-pill">11 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-green">
+                  <img src="../../assets/icons/crime.svg" alt="crime">
+                  Crime</span></td>
+                <td><span class="category-used-pill">9 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-gray">
+                  <img src="../../assets/icons/drama.svg" alt="drama">
+                  Drama</span></td>
+                <td><span class="category-used-pill">19 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-green">
+                  <img src="../../assets/icons/horor.svg" alt="horror">
+                  Horror</span></td>
+                <td><span class="category-used-pill">8 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-brown">
+                  <img src="../../assets/icons/romance.svg" alt="romance">
+                  Romance</span></td>
+                <td><span class="category-used-pill">2 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-blue">
+                  <img src="../../assets/icons/sci.svg" alt="sci-fi">
+                  Sci-Fi</span></td>
+                <td><span class="category-used-pill">18 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="tag-pill is-gray">
+                  <img src="../../assets/icons/thiler.svg" alt="thriller">
+                  Thriller</span></td>
+                <td><span class="category-used-pill">13 movies</span></td>
+                <td>
+                  <div class="category-actions">
+                     <button type="button" class="promo-btn">
+                      <img src="../../assets/icons/edit.svg" alt="edit">
+                      Edit</button>
+                    <button type="button" class="promo-btn-danger">
+                      <img src="../../assets/icons/delete.svg" alt="delete">
+                      Delete</button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer-wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img class="icon-img" src="../../assets/icons/logo-footer.svg" alt="CinePop logo">
+          <strong>CinePop</strong>
+        </div>
+        <p class="footer-desc">Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <p class="footer-title">EXPLORE</p>
+        <ul class="footer-links">
+          <li><a href="../../index.html">Now Showing</a></li>
+          <li><a href="../../index.html#catalog">Browse all movies</a></li>
+          <li><a href="../dashboard/index.html">Admin dashboard</a></li>
+          <li><a href="../bookings/index.html">Bookings</a></li>
+          <li><a href="../../pages/profile.html">Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">BOX OFFICE</p>
+        <ul class="footer-links">
+          <li><a href="../dashboard/index.html">Admin panel</a></li>
+          <li><a href="../schedules/index.html">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-row">
+      <div class="footer-copy">© 2026 CinePop.</div>
+      <div class="admin-toast" role="status" aria-live="polite">
+        <img src="../../assets/icons/ceklis-lingkaran.svg" alt="" width="14" height="14">
+        <span>Category deleted.</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
